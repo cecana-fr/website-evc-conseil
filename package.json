@@ -10,8 +10,8 @@
     "test": "node scripts/check-site.mjs"
   },
   "dependencies": {
-    "astro": "^7.4.13",
-    "lucide-static": "^1.86.0"
+    "astro": "^7.5.2",
+    "lucide-static": "^1.94.0"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
