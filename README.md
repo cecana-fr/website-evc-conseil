@@ -18,8 +18,14 @@ La CI (`.github/workflows/ci.yml`) exécute `check`, `build` et `test` sur chaqu
 ## Contenu
 
 - Pages : `src/pages/`. Données partagées (e-mail, LinkedIn, OSForms, navigation) : `src/content/site.ts`.
-- Articles : `src/content/articles/*.md`. Le nom du fichier est l’URL de l’article, à ne pas renommer (référencement).
-- Images optimisées par Astro : `src/assets/images/`. Images des articles servies telles quelles : `public/images/`.
+- Articles : `src/content/articles/*.md`, en Markdown. Le nom du fichier est l’URL de l’article, à ne pas renommer (référencement). Le front matter est validé par `src/content.config.ts` : `cover` (image dans `src/assets/images/`), `coverAlt`, `legacyAnchors` (ancres de l’ancien site).
+  - Sous-titre `##`, sous-partie `###`, encadré vert `>`, légende `***texte***`.
+  - Image : `![texte alternatif](../../assets/images/articles/fichier.webp)`. Plusieurs images dans le même paragraphe (une par ligne) forment une galerie sur une ligne, légendée par le paragraphe suivant.
+  - Seuls les tableaux restent en HTML (légende accessible, cellules fusionnées, mise en évidence `class="hl"`).
+- Images : toutes dans `src/assets/images/`, optimisées par Astro (`srcset`, empreinte dans le nom, erreur de build si une image manque). `public/` ne contient que `favicon.svg` et `robots.txt`.
+- Polices : déclarées dans `astro.config.mjs` (API `fonts`, fournisseur local), préchargées par `<Font />` dans `SiteLayout.astro`, utilisées via `var(--font-body)` et `var(--font-display)`. Les fichiers sont statiques : Avenir Next LT Pro Regular (400) et BiomeW SemiBold Italic (600) ; le gras d’Avenir est synthétisé par le navigateur.
+- Styles : `src/styles/site.css` pour les variables, la typographie, les boutons et les sections des pages d’accueil et de services ; les styles propres à un composant ou à une page sont dans son bloc `<style>`.
+- Sitemap : généré par `@astrojs/sitemap` (`/sitemap-index.xml`), hors `/contact/merci/` et 404 ; `/sitemap.xml`, adresse de l’ancien site, en est une copie.
 
 ## Anciennes URL
 

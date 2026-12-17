@@ -3,6 +3,11 @@ import { Image } from 'astro:assets';
 import backgroundPistache1FromPptImg from '../assets/images/background-pistache1-from-ppt.webp';
 import choisirEvcconseilFondBlancImg from '../assets/images/choisir-evcconseil-fond-blanc-2.webp';
 import franckMartinImg from '../assets/images/franck-martin.webp';
+import brandBand1 from '../assets/images/logo-27-acteurs-bandeau1sur4.webp';
+import brandBand2 from '../assets/images/logo-27-acteurs-bandeau2sur4.webp';
+import brandBand3 from '../assets/images/logo-27-acteurs-bandeau3sur4.webp';
+import brandBand4 from '../assets/images/logo-27-acteurs-bandeau4sur4.webp';
+import marketPuzzle from '../assets/images/positions-business-morcelees.svg';
 import ButtonRow from '../components/ButtonRow.astro';
 import SiteLayout from '../layouts/SiteLayout.astro';
 
@@ -10,12 +15,7 @@ const cta = [
   { label: 'Services', href: '/services/' },
   { label: 'Contact', href: '/contact/' },
 ];
-const brandBands = [
-  { src: '/images/logo-27-acteurs-bandeau1sur4.webp', width: 1056, height: 333 },
-  { src: '/images/logo-27-acteurs-bandeau2sur4.webp', width: 1071, height: 274 },
-  { src: '/images/logo-27-acteurs-bandeau3sur4.webp', width: 1089, height: 233 },
-  { src: '/images/logo-27-acteurs-bandeau4sur4.webp', width: 1136, height: 326 },
-];
+const brandBands = [brandBand1, brandBand2, brandBand3, brandBand4];
 ---
 
 <SiteLayout
@@ -54,7 +54,7 @@ const brandBands = [
       </div>
       <p class="brands-title">Echantillon de marques sur le marché européen :</p>
       <div class="brand-logos">
-        {brandBands.map((band) => <img {...band} alt="" loading="lazy" decoding="async" />)}
+        {brandBands.map((band) => <Image src={band} widths={[300, 600]} sizes="(max-width: 48rem) 45vw, 18rem" alt="" />)}
       </div>
       <p class="visually-hidden">Logos de fabricants de bornes de charge, dont Siemens, ABB, Hager, Schneider Electric, Alfen, Alpitronic, Autel, Chargepoly, Wallbox et EVBox.</p>
       <ButtonRow links={cta} />
@@ -65,7 +65,7 @@ const brandBands = [
     <div class="wrap">
       <h2 id="market-title">Les infrastructures de recharge : <span class="accent">un marché complexe</span></h2>
       <div class="market">
-        <img src="/images/positions-business-morcelees.svg" width="320" height="320" alt="Puzzle : des positions business morcelées" loading="lazy" />
+        <Image src={marketPuzzle} width={320} height={320} alt="Puzzle : des positions business morcelées" />
         <div class="market-points">
           <p class="box box-green">Beaucoup de métiers sont impliqués dans la mise en œuvre d'IRVE, dont certains sont totalement nouveaux.</p>
           <p class="callout">Les offres sont souvent difficiles à comparer</p>

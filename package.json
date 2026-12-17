@@ -10,6 +10,7 @@
     "test": "node scripts/check-site.mjs"
   },
   "dependencies": {
+    "@astrojs/sitemap": "^3.7.8",
     "astro": "^7.5.2",
     "lucide-static": "^1.94.0"
   },

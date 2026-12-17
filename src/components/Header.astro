@@ -1,0 +1,51 @@
+---
+import { Image } from 'astro:assets';
+import logo from '../assets/images/logo-evc-conseil.webp';
+import { navigation } from '../content/site';
+import Icon from './Icon.astro';
+
+const current = (href: string) => (href === '/' ? Astro.url.pathname === '/' : Astro.url.pathname.startsWith(href)) ? 'page' : undefined;
+---
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="/" aria-label="EVC Conseil — Accueil">
+      <Image src={logo} widths={[280, 560]} sizes="(max-width: 48rem) 11rem, 17.5rem" alt="" loading="eager" />
+    </a>
+    <nav class="desktop-nav" aria-label="Navigation principale">
+      {navigation.map(({ label, href }) => <a href={href} aria-current={current(href)}>{label}</a>)}
+    </nav>
+    <details class="mobile-nav">
+      <summary><Icon name="menu" /><span class="visually-hidden">Menu</span></summary>
+      <nav aria-label="Navigation principale">
+        {navigation.map(({ label, href }) => <a href={href} aria-current={current(href)}>{label}</a>)}
+      </nav>
+    </details>
+  </div>
+</header>
+
+<script>
+  const menu = document.querySelector<HTMLDetailsElement>('.mobile-nav');
+  menu?.addEventListener('click', (event) => {
+    if (event.target instanceof Element && event.target.closest('a')) menu.open = false;
+  });
+</script>
+
+<style>
+  .site-header { background: var(--green); color: #fff; }
+  .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 5.5rem; }
+  .logo img { width: clamp(11rem, 24vw, 17.5rem); }
+  .desktop-nav { display: flex; gap: 1.6rem; }
+  nav a { color: #fff; text-decoration: none; font-size: 0.95rem; padding-block: 0.25rem; }
+  .desktop-nav a:hover { box-shadow: inset 0 -1px 0 currentColor; }
+  nav a[aria-current='page'] { box-shadow: inset 0 -2px 0 currentColor; font-weight: 700; }
+  .mobile-nav { display: none; position: relative; }
+  .mobile-nav summary { list-style: none; cursor: pointer; padding: 0.5rem; }
+  .mobile-nav summary::-webkit-details-marker { display: none; }
+  .mobile-nav summary :global(.icon) { width: 1.75rem; height: 1.75rem; }
+  .mobile-nav nav { position: absolute; right: 0; top: 100%; z-index: 3; display: grid; gap: 0.4rem; min-width: 12rem; padding: 1rem 1.25rem; background: var(--green); border-radius: 0 0 0.75rem 0.75rem; }
+  @media (max-width: 48rem) {
+    .desktop-nav { display: none; }
+    .mobile-nav { display: block; }
+  }
+</style>

@@ -1,5 +1,5 @@
 // Checks the built site in dist/: every internal link and asset resolves,
-// every #anchor exists, the sitemap only lists existing pages, and every URL
+// every #anchor exists, the sitemap lists exactly the indexable pages, and every URL
 // of the former site still answers (page or redirect). No dependencies.
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { join, relative, sep } from 'node:path';
@@ -49,14 +49,34 @@ for (const file of htmlFiles) {
   for (const [, url] of html.matchAll(/<meta property="og:image" content="([^"]+)"/g)) checkUrl(url, from);
 }
 
-const sitemap = readFileSync(join(dist, 'sitemap.xml'), 'utf8');
-for (const [, loc] of sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)) checkUrl(loc, '/sitemap.xml');
+// Sitemap (@astrojs/sitemap): the index lists sitemap files, which list pages.
+// Every indexable page must be listed, and nothing else.
+const locs = (file) => [...read(file).matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+const index = join(dist, 'sitemap-index.xml');
+const listed = new Set();
+for (const loc of locs(index)) {
+  const file = resolve(loc.slice(site.length));
+  if (!file) errors.push(`sitemap-index.xml: missing ${loc}`);
+  else for (const page of locs(file)) listed.add(page);
+}
+for (const page of listed) checkUrl(page, '/sitemap-index.xml');
+const indexable = htmlFiles
+  .filter((file) => !/<meta name="robots" content="noindex"|http-equiv="refresh"/.test(read(file)))
+  .map((file) => site + pageOf(file).replace(/index\.html$/, ''));
+for (const page of indexable) if (!listed.has(page)) errors.push(`sitemap: ${page} is not listed`);
+for (const page of listed) if (!indexable.includes(page)) errors.push(`sitemap: ${page} should not be listed`);
+if (!existsSync(join(dist, 'sitemap.xml')) || read(join(dist, 'sitemap.xml')) !== read(index)) {
+  errors.push('sitemap.xml (URL of the former site) must be a copy of sitemap-index.xml');
+}
+if (!/^Sitemap: https:\/\/evc-conseil\.fr\/sitemap-index\.xml$/m.test(read(join(dist, 'robots.txt')))) {
+  errors.push('robots.txt must point to /sitemap-index.xml');
+}
 
 if (!existsSync(join(dist, '404.html'))) errors.push('dist/404.html is missing');
 
 const legacy = JSON.parse(readFileSync(new URL('../tests/legacy-urls.json', import.meta.url), 'utf8'));
 for (const { path, anchors = [], redirect } of legacy.urls) {
-  for (const variant of new Set([path, path.endsWith('/') ? path : `${path}/`])) {
+  for (const variant of new Set([path, path.endsWith('/') || /\.\w+$/.test(path) ? path : `${path}/`])) {
     const file = resolve(variant);
     if (!file) {
       errors.push(`legacy URL ${variant} does not answer`);
@@ -76,4 +96,4 @@ if (errors.length) {
   console.error(`${errors.length} problem(s) in the built site:\n- ${errors.join('\n- ')}`);
   process.exit(1);
 }
-console.log(`OK: ${htmlFiles.length} pages, ${legacy.urls.length} legacy URLs checked.`);
+console.log(`OK: ${htmlFiles.length} pages (${listed.size} in the sitemap), ${legacy.urls.length} legacy URLs checked.`);
