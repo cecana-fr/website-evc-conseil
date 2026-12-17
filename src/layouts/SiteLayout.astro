@@ -1,6 +1,7 @@
 ---
 import Icon from '../components/Icon.astro';
 import { contact, navigation } from '../content/site';
+import defaultImage from '../assets/images/background-pistache1-from-ppt.webp';
 import '../styles/site.css';
 
 interface Props {
@@ -10,7 +11,7 @@ interface Props {
   noindex?: boolean;
 }
 
-const { title, description, image = '/images/background-pistache1-from-ppt.webp', noindex = false } = Astro.props;
+const { title, description, image = defaultImage.src, noindex = false } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const socialImage = new URL(image, Astro.site);
 const current = (href: string) => (href === '/' ? Astro.url.pathname === '/' : Astro.url.pathname.startsWith(href)) ? 'page' : undefined;
@@ -25,7 +26,7 @@ const current = (href: string) => (href === '/' ? Astro.url.pathname === '/' : A
     <meta name="theme-color" content="#235b3b" />
     <title>{title}</title>
     {noindex && <meta name="robots" content="noindex" />}
-    <link rel="canonical" href={canonical} />
+    {!noindex && <link rel="canonical" href={canonical} />}
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="fr_FR" />

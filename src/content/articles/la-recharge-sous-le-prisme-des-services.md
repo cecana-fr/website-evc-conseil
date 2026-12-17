@@ -3,7 +3,7 @@ title: "La recharge sous le prisme des services"
 description: "Comprendre le marché de la recharge des véhicules électriques - Chapitre 3/4"
 pubDate: 2025-06-30
 author: Franck MARTIN
-cover: /images/acteurs-nb.webp
+cover: ../../assets/images/acteurs-nb.webp
 chapter: 3
 ---
 

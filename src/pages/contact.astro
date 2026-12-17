@@ -1,4 +1,6 @@
 ---
+import { Image } from 'astro:assets';
+import backgroundPistache1FromPptImg from '../assets/images/background-pistache1-from-ppt.webp';
 import { contact, osforms } from '../content/site';
 import SiteLayout from '../layouts/SiteLayout.astro';
 ---
@@ -8,10 +10,10 @@ import SiteLayout from '../layouts/SiteLayout.astro';
   description="Contactez EVC Conseil, expert indépendant des infrastructures de recharge pour véhicules électriques."
 >
   <section class="contact-hero" aria-labelledby="contact-title">
-    <img class="hero-bg" src="/images/background-pistache1-from-ppt.webp" width="1600" height="1065" alt="" fetchpriority="high" />
+    <Image class="hero-bg" src={backgroundPistache1FromPptImg} widths={[640, 1024, 1600]} sizes="100vw" alt="" loading="eager" fetchpriority="high"/>
     <div class="wrap">
       <h1 id="contact-title">Contact</h1>
-      <p class="lead">Pour toute question sur mes services, contactez-moi via le formulaire ci-dessous, par <a class="sage" href={`mailto:${contact.email}`}>mail</a> ou <a class="sage" href={contact.linkedin} rel="noopener">linkedin</a></p>
+      <p class="lead">Pour toute question sur mes services, contactez-moi via le formulaire ci-dessous, par <a href={`mailto:${contact.email}`}>mail</a> ou <a href={contact.linkedin} rel="noopener">linkedin</a></p>
 
       <div class="form-panel">
         <form id="contact-form" action={osforms.endpoint} method="post" aria-labelledby="contact-title" aria-describedby="form-required">

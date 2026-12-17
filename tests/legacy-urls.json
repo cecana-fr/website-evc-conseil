@@ -1,0 +1,18 @@
+{
+  "$comment": "URLs of the former Hostinger site (sitemap of 24/11/2026). Each must still answer on the new site, as a page or as a redirect page. 'anchor' must exist on the target page.",
+  "urls": [
+    { "path": "/" },
+    { "path": "/services", "anchors": ["en-tete", "expertise", "consulting", "formation"] },
+    { "path": "/contact" },
+    { "path": "/ressources" },
+    { "path": "/la-recharge-sous-le-prisme-de-lenergie", "anchors": ["r-1"] },
+    { "path": "/la-recharge-sous-le-prisme-des-usages", "anchors": ["r-2"] },
+    { "path": "/la-recharge-sous-le-prisme-des-services", "anchors": ["r-3"] },
+    { "path": "/la-recharge-sous-le-prisme-du-materiel", "anchors": ["r-4"] },
+    { "path": "/quelle-puissance-de-bornes-de-charge-ac-choisir-pour-une-infrastructure-de-recharge-pro-", "anchors": ["r-5"] },
+    { "path": "/en", "redirect": "/" },
+    { "path": "/en/services", "redirect": "/services/" },
+    { "path": "/en/contact", "redirect": "/contact/" },
+    { "path": "/accueil-copy", "redirect": "/" }
+  ]
+}

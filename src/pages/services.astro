@@ -1,4 +1,12 @@
 ---
+import { Image } from 'astro:assets';
+import dureeImg from '../assets/images/duree.webp';
+import formationImg from '../assets/images/formation.webp';
+import imageProcessusExpertiseIrveImg from '../assets/images/image-processus-expertise-irve.webp';
+import irveAcB2bImg from '../assets/images/irve-ac-b2b.webp';
+import kempowerChargingSolutionsLogisticsImg from '../assets/images/kempower-charging-solutions-logistics-2-1920x1080.webp';
+import labImg from '../assets/images/lab.webp';
+import thematiquesImg from '../assets/images/thematiques.webp';
 import ButtonRow from '../components/ButtonRow.astro';
 import SiteLayout from '../layouts/SiteLayout.astro';
 
@@ -30,7 +38,7 @@ const back = (id: string) => [
     <div class="wrap">
       <h1 id="expertise-title" class="service-title">Vous avez un projet d'infrastructure de recharge pour votre site</h1>
       <div class="media-text">
-        <img src="/images/irve-ac-b2b.webp" width="999" height="667" alt="Bornes de recharge AC sur un parking d’entreprise" loading="lazy" />
+        <Image src={irveAcB2bImg} widths={[480, 800, 1200]} sizes="(max-width: 48rem) 100vw, 45vw" alt="Bornes de recharge AC sur un parking d’entreprise" loading="lazy"/>
         <div>
           <p>L'usage de votre future infrastructure de recharge va orienter votre projet vers des solutions et des services adaptés à votre besoin spécifique.</p>
           <p>Faire appel à un expert indépendant dès la phase amont vous permet de structurer le projet indépendamment des orientations que favorisent les fournisseurs pour coller à leur offre.</p>
@@ -38,7 +46,7 @@ const back = (id: string) => [
       </div>
 
       <h2 class="step-title">1. Un process clair : EVC Conseil vous accompagne dans les 4 étapes de votre projet</h2>
-      <img src="/images/image-processus-expertise-irve.webp" width="1600" height="475" alt="Les 4 étapes : cadrage, développement, exécution, exploitation" loading="lazy" style="max-width: 46rem; margin-inline: auto" />
+      <Image src={imageProcessusExpertiseIrveImg} widths={[480, 800, 1200, 1600]} sizes="(max-width: 48rem) 100vw, 46rem" alt="Les 4 étapes : cadrage, développement, exécution, exploitation" loading="lazy" style="max-width: 46rem; margin-inline: auto"/>
       <div class="steps">
         {steps.map(({ name, items }) => (
           <div>
@@ -55,7 +63,7 @@ const back = (id: string) => [
           <div class="theme"><p><strong>Usages :</strong></p><p>accessibilité des parking (horaires, emplacements), profils d'usagers (employés, commerciaux, livreurs, etc), types de véhicules, vitesse de charge, contrôle d'accès (badges, codes...), paiement, rétribution</p></div>
           <div class="theme light"><p><strong>Contraintes techniques :</strong></p><p>fréquentation, garantie de service énergétique, environnement, design, emplacement des zones techniques, énergie, puissance, tendances long terme, connectivité, interface web et informatique, réglementaire</p></div>
         </div>
-        <img src="/images/thematiques.webp" width="1130" height="1137" alt="Les 25 thématiques couvertes, réparties par famille" loading="lazy" />
+        <Image src={thematiquesImg} widths={[480, 800, 1200]} sizes="(max-width: 48rem) 100vw, 45vw" alt="Les 25 thématiques couvertes, réparties par famille" loading="lazy"/>
         <div>
           <div class="theme"><p><strong>Opérationnelles :</strong></p><p>services d'exploitation</p></div>
           <div class="theme light"><p><strong>Economiques :</strong></p><p>modèles économiques, coût du projet</p></div>
@@ -65,7 +73,7 @@ const back = (id: string) => [
 
       <h2 class="step-title">3. Une installation qui s'inscrit dans la durée</h2>
       <div class="media-text">
-        <img src="/images/duree.webp" width="1600" height="873" alt="Croissance progressive du nombre de points de charge" loading="lazy" />
+        <Image src={dureeImg} widths={[480, 800, 1200]} sizes="(max-width: 48rem) 100vw, 45vw" alt="Croissance progressive du nombre de points de charge" loading="lazy"/>
         <div>
           <p>Compte tenu du cadre réglementaire actuel, le parc de véhicules légers sera 100% électrique à horizon 2050. Il faut donc prévoir une adaptation progressive des IRVE* pour accompagner ce passage à l'échelle.</p>
           <p>Afin d'éviter de tout repenser tous les 5 ou 10 ans, votre projet d'aujourd'hui doit être pensé avec cette ligne de mire à 25 ans.</p>
@@ -91,10 +99,10 @@ const back = (id: string) => [
           <li>Veille technologique, technique, réglementaire, produit</li>
           <li>Tracking qualité, diagnostic / résolution de problèmes</li>
         </ul>
-        <img src="/images/lab.webp" width="812" height="521" alt="Laboratoire d’essais de bornes de recharge" loading="lazy" />
+        <Image src={labImg} widths={[480, 800, 1200]} sizes="(max-width: 48rem) 100vw, 45vw" alt="Laboratoire d’essais de bornes de recharge" loading="lazy"/>
       </div>
       <div class="media-text" style="margin-top: 2rem">
-        <img src="/images/kempower-charging-solutions-logistics-2-1920x1080.webp" width="1600" height="900" alt="Station de recharge pour véhicules logistiques" loading="lazy" />
+        <Image src={kempowerChargingSolutionsLogisticsImg} widths={[480, 800, 1200]} sizes="(max-width: 48rem) 100vw, 45vw" alt="Station de recharge pour véhicules logistiques" loading="lazy"/>
         <div class="brand">
           <p>Pour les projets d’ampleur, EVC Conseil peut s'associer à la société P3 group pour mobiliser une force d'ingénierie importante.</p>
           <p>P3 group est une société d'ingénierie allemande, qui compte plus de 250 collaborateurs spécialisés dans la mobilité électrique avec une connaissance pointue du marché, et un laboratoire dédié à ce domaine.</p>
@@ -120,7 +128,7 @@ const back = (id: string) => [
           <p>Public ciblé : ingénieurs (ou élèves), techniciens (ou élèves), cadres.</p>
           <p>Elle est dispensée à l'IFP Energies Nouvelles de Rueil-Malmaison depuis 2023 en 3ème cycle ingénieur.</p>
         </div>
-        <img src="/images/formation.webp" width="1024" height="1024" alt="Session de formation en salle" loading="lazy" />
+        <Image src={formationImg} widths={[480, 800, 1200]} sizes="(max-width: 48rem) 100vw, 45vw" alt="Session de formation en salle" loading="lazy"/>
       </div>
       <ButtonRow links={back('en-tete')} />
     </div>

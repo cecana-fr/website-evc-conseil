@@ -14,7 +14,7 @@ const { Content } = await render(article);
 const { title, description, pubDate, author, cover } = article.data;
 ---
 
-<SiteLayout title={`${title} | EVC Conseil`} description={description} image={cover}>
+<SiteLayout title={`${title} | EVC Conseil`} description={description} image={cover.src}>
   <article class="wrap article">
     <header id="haut" class="article-header">
       <h1>{title}</h1>

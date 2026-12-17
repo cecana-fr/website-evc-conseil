@@ -3,7 +3,7 @@ title: "Quelle puissance de bornes de charge AC choisir pour une Infrastructure 
 description: "Alors que les véhicules disposent de puissance de charge de 7, 11 ou 22kW, et que les bornes existent en 7, 11 et 22kW, que choisir et pourquoi ?\nOn vous aide à comprendre pour faire un choix éclairé."
 pubDate: 2026-11-23
 author: Franck MARTIN
-cover: /images/aide-installation-entreprise-bq9fl82i.webp
+cover: ../../assets/images/aide-installation-entreprise-bq9fl82i.webp
 ---
 
 <section id="r-5">

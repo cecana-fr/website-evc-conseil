@@ -3,7 +3,7 @@ title: "La recharge sous le prisme du matériel"
 description: "Comprendre le marché de la recharge des véhicules électriques - Chapitre 4/4"
 pubDate: 2025-07-03
 author: Franck MARTIN
-cover: /images/une-voiture-electrique.webp
+cover: ../../assets/images/une-voiture-electrique.webp
 chapter: 4
 ---
 

@@ -3,7 +3,7 @@ title: "La recharge sous le prisme de l'énergie"
 description: "Comprendre le marché de la recharge des véhicules électriques - Chapitre 1/4"
 pubDate: 2025-05-14
 author: Franck MARTIN
-cover: /images/compteur-et-tableau-3-nb.webp
+cover: ../../assets/images/compteur-et-tableau-3-nb.webp
 chapter: 1
 ---
 

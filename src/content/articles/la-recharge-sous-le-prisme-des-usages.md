@@ -3,7 +3,7 @@ title: "La recharge sous le prisme des usages"
 description: "Comprendre le marché de la recharge des véhicules électriques - Chapitre 2/4"
 pubDate: 2025-06-02
 author: Franck MARTIN
-cover: /images/ax-edf.webp
+cover: ../../assets/images/ax-edf.webp
 chapter: 2
 ---
 
