@@ -42,9 +42,13 @@ const socialImage = new URL(image, Astro.site);
     <meta name="twitter:card" content="summary_large_image" />
   </head>
   <body>
-    <a class="skip-link" href="#main">Aller au contenu</a>
+    <a class="skip-link" href="#main">
+      Aller au contenu
+    </a>
     <Header />
-    <main id="main" tabindex="-1"><slot /></main>
+    <main id="main" tabindex="-1">
+      <slot />
+    </main>
     <Footer />
   </body>
 </html>

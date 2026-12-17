@@ -1,10 +1,10 @@
 ---
 title: "La recharge sous le prisme de l'énergie"
-description: "Comprendre le marché de la recharge des véhicules électriques - Chapitre 1/4"
+description: 'Comprendre le marché de la recharge des véhicules électriques - Chapitre 1/4'
 pubDate: 2025-05-14
 author: Franck MARTIN
 cover: ../../assets/images/compteur-et-tableau-3-nb.webp
-coverAlt: "Technicien intervenant sur un compteur et un tableau électrique"
+coverAlt: 'Technicien intervenant sur un compteur et un tableau électrique'
 chapter: 1
 ---
 
@@ -47,7 +47,7 @@ Tout d’abord la puissance électrique nécessaire à la recharge de la batteri
 - Puissance de charge d'un véhicule électrique en charge lente (appelée « charge AC ») : de 3 000 à 22 000 W, ou 3 à 22 kW
 - Puissance de charge d'un véhicule électrique en charge rapide (appelée « charge DC ») : de 50 000 à 200 000 W, ou 50 à 200 kW
 
-*\*W : prononcer « **w**att » (ou « **k**ilo **w**att » pour kW), c’est l’unité de puissance de l’énergie électrique, l’équivalent du cheval pour les voitures thermiques.*
+_\*W : prononcer « **w**att » (ou « **k**ilo **w**att » pour kW), c’est l’unité de puissance de l’énergie électrique, l’équivalent du cheval pour les voitures thermiques._
 
 Cette puissance élevée peut excéder les capacités des installations électriques classiques, qu’elles soient domestiques, professionnelles ou publiques. Par conséquent, il est souvent nécessaire d’adapter ou de renforcer les infrastructures locales pour pouvoir supporter ces charges élevées :
 
@@ -73,7 +73,7 @@ Ces 2 sujets ne sont pas en soit d’une grande complexité, néanmoins dans le 
 
 Le comptage est un sujet très réglementé par les institutions : pour chaque grandeur physique qui fait l’objet d’un commerce significatif, les appareils qui sont chargés de les mesurer doivent respecter des cahiers de charges strictes. Les compteurs électriques de faible puissance (jusqu’à 22kW) respectant la réglementation existaient dans l’industrie avant les bornes AC. Ainsi, les bornes de charge AC avec compteur intégré existent depuis longtemps. Pour autant, au niveau de puissance des bornes AC, la réglementation n’impose pas (…pas encore) de facturer le service de charge « au kWh\* », c’est-à-dire de facturer l’exacte quantité d’énergie vendue. Il est toléré de facturer autrement (à la minute par exemple), même si les pouvoirs publics poussent à facturer l’énergie (pour la « transparence des prix »). Il est donc tout à fait possible d’acheter des bornes AC sans compteur, et d’en trouver encore sur le territoire, auquel cas le service est souvent facturé à la minute. Les pionniers des infrastructures de recharge – par soucis d’économie – ont historiquement déployé des bornes AC sans compteur, donc il n’est pas rare de tomber sur ces cas sur de « vieilles bornes ». Aujourd’hui pour les nouvelles installations de bornes AC, il est d’usage de compter et de vendre le service au regard de l’énergie distribuée.
 
-*\*kWh : prononcer « **k**ilo **w**att **h**eure » en un seul mot, c’est l’unité de « volume » de l’énergie électrique, l’équivalent du litre d’essence.*
+_\*kWh : prononcer « **k**ilo **w**att **h**eure » en un seul mot, c’est l’unité de « volume » de l’énergie électrique, l’équivalent du litre d’essence._
 
 Pour les bornes plus puissante (bornes DC) l’histoire est assez différente : l’industrie n’avait pas développé de matériel de comptage en courant et tension DC avant que ne surviennent les bornes DC. Les fabricants de bornes et leur eco-système industriel ont donc « attendu » que les pouvoir publics réglementent. Et ça n’est que depuis avril 2024 qu’il est obligatoire d’intégrer un compteur sur les nouvelles bornes dont la puissance est supérieure ou égale à 50 kW. L’industrie de la recharge a donc développé des « compteurs DC » en 2022 – 2023 en adéquation avec cette réglementation à venir.
 

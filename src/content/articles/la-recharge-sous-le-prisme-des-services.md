@@ -1,10 +1,10 @@
 ---
-title: "La recharge sous le prisme des services"
-description: "Comprendre le marché de la recharge des véhicules électriques - Chapitre 3/4"
+title: 'La recharge sous le prisme des services'
+description: 'Comprendre le marché de la recharge des véhicules électriques - Chapitre 3/4'
 pubDate: 2025-06-30
 author: Franck MARTIN
 cover: ../../assets/images/acteurs-nb.webp
-coverAlt: "Schéma des acteurs de la recharge : CPO, MSP, plateforme d’itinérance, gestionnaires de réseau et fournisseur d’énergie"
+coverAlt: 'Schéma des acteurs de la recharge : CPO, MSP, plateforme d’itinérance, gestionnaires de réseau et fournisseur d’énergie'
 chapter: 3
 ---
 

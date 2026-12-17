@@ -1,10 +1,10 @@
 ---
-title: "La recharge sous le prisme du matériel"
-description: "Comprendre le marché de la recharge des véhicules électriques - Chapitre 4/4"
+title: 'La recharge sous le prisme du matériel'
+description: 'Comprendre le marché de la recharge des véhicules électriques - Chapitre 4/4'
 pubDate: 2025-07-03
 author: Franck MARTIN
 cover: ../../assets/images/une-voiture-electrique.webp
-coverAlt: "Photographie d’époque : une voiture électrique branchée à une borne de recharge au début du XXe siècle"
+coverAlt: 'Photographie d’époque : une voiture électrique branchée à une borne de recharge au début du XXe siècle'
 chapter: 4
 ---
 
@@ -31,7 +31,7 @@ La borne doit s’adapter à l’ensemble des fonctionnalités et contraintes ex
 
 Pour autant, toutes les bornes ne portent pas à elles seules l’ensemble du fardeau technique : elles ont, comme le marché de la recharge, leur propre segmentation.
 
-***Il a existé des bornes au début du siècle dernier. Oui : il y avait des véhicules électriques. Bien que je dépeigne un secteur industriel peu mature aujourd'hui, il est surement plus qualitatif qu'à l'époque !***
+_**Il a existé des bornes au début du siècle dernier. Oui : il y avait des véhicules électriques. Bien que je dépeigne un secteur industriel peu mature aujourd'hui, il est surement plus qualitatif qu'à l'époque !**_
 
 Ce marché de la borne de charge est segmenté en 2 :
 
@@ -40,7 +40,7 @@ Ce marché de la borne de charge est segmenté en 2 :
 
 Cette segmentation est liée à la technologie : le « barycentre technique » des bornes DC est la conversion de puissance AC – DC, qui représente environ la moitié du coût du produit(\*). Les fabricants de bornes DC sont donc forcément légitimes sur cette fonction technique (la conversion de puissance).
 
-*\* : le coût des modules de conversion AC – DC est depuis quelques années très challengé par les fabricants chinois. Il représentait plus de la moitié du prix des bornes en 2020, il est passé sous 50% depuis, et continue de décroitre rapidement. Néanmoins il reste le 1er enjeu technique de la borne DC.*
+_\* : le coût des modules de conversion AC – DC est depuis quelques années très challengé par les fabricants chinois. Il représentait plus de la moitié du prix des bornes en 2020, il est passé sous 50% depuis, et continue de décroitre rapidement. Néanmoins il reste le 1er enjeu technique de la borne DC._
 
 Sur les bornes AC : pas de conversion AC – DC et pas vraiment non plus de barycentre technique. On a plutôt affaire à un ensemble d’enjeux techniques, et surtout une capacité d’optimisation technico-économique, de choix prestation bien pensés, d’un système bien construit pour un prix final bien taillé. Bref un équilibre global très multifactoriel, et donc assez subtil.
 
@@ -58,25 +58,25 @@ Comme vu dans le 1er chapitre (le prisme énergie), les chargeurs embarqués ét
 
 ![Chargeur embarqué Valeo 7kW](../../assets/images/articles/chargeur-embarque-valeo-7kw.webp)
 
-***Chargeur embarqué Valeo 7kW***
+_**Chargeur embarqué Valeo 7kW**_
 
 Les chargeurs embarqués dans les véhicules font de leur côté 7,4kW / 11kW ou 22kW.
 
-*Aparté sur le calcul de puissance, et le lien avec le courant :*
+_Aparté sur le calcul de puissance, et le lien avec le courant :_
 
-*Puissance (en Watt) = Courant (en Ampère) x Tension (en Volt)*
+_Puissance (en Watt) = Courant (en Ampère) x Tension (en Volt)_
 
-*7 400 Watt = 32A x 230V x 1*
+_7 400 Watt = 32A x 230V x 1_
 
-*11 000 Watt = 16A x230V x 3*
+_11 000 Watt = 16A x230V x 3_
 
-*22 000 Watt = 32A x230V x 3*
+_22 000 Watt = 32A x230V x 3_
 
-*Bien qu’on parle souvent de 400V en triphasé, le calcul est effectué avec 230V car en triphasé comme en monophasé la tension entre phase et neutre et de 230V. Le 400V se mesure lui entre 2 phases.*
+_Bien qu’on parle souvent de 400V en triphasé, le calcul est effectué avec 230V car en triphasé comme en monophasé la tension entre phase et neutre et de 230V. Le 400V se mesure lui entre 2 phases._
 
 Bien que les niveaux de puissance soient significativement différents, il y a en réalité assez peu d’écart entre le prix d’une borne 7, 11 ou 22kW. En effet ce qui coûte vraiment c’est la conversion de puissance (qui là est dans le chargeur embarqué dans le véhicule). Dans la borne, il y a bien un surcoût de plusieurs € sur quelques composants (pour en faire la liste : le contacteur, le compteur d’énergie, les capteurs de courant et tension, le câblage, le PCB\* et les borniers) mais sur l’ensemble des composants et des coûts de fabrication cela pèse assez peu au global. A la fin une borne 22kW va coûter 10% plus chère qu’une 7kW ou une 11kW. Ces 10% (chiffre moyen) peuvent pousser certains fabricants à faire l’impasse sur les bornes 22kW, a minima sur certains sous-segments.
 
-*\* : le PCB est la carte électronique sans les composants. Elle héberge donc les composants. Quand le courant circule sur le PCB, il a un fort impact sur son coût : il coûte significativement plus cher en 32A qu’en 16A.*
+_\* : le PCB est la carte électronique sans les composants. Elle héberge donc les composants. Quand le courant circule sur le PCB, il a un fort impact sur son coût : il coûte significativement plus cher en 32A qu’en 16A._
 
 Focus sur la compatibilité entre les bornes AC et les véhicules :
 
@@ -108,19 +108,19 @@ Au-delà de la puissance, il existe 3 sous-catégories de bornes AC, typées par
 
 La borne B2C ou « à la maison » : de format wallbox (« boitier à fixer au mur ») et de facture en général moins robuste que les 2 suivantes.
 
-***Wallbox B2C de marque Circontrol, modèle eHome***
+_**Wallbox B2C de marque Circontrol, modèle eHome**_
 
 ![Wallbox B2B de marque Alfen](../../assets/images/articles/alfen-double-pro-line-kopen-3.webp)
 
 La borne B2B : format wallbox également, plus robuste que la borne B2C en général, et toujours équipée d’un compteur d’énergie pour facturer l'énergie distribuée sur la session (ce qui n’est pas nécessaire en B2C), et d'un écran.
 
-***Wallbox B2B de marque Alfen***
+_**Wallbox B2B de marque Alfen**_
 
 ![Borne de voirie de marque G2](../../assets/images/articles/g2-borne-de-recharge-en-voirie.webp)
 
 La borne B2G ou voirie : format « sur pied », c’est-à-dire à fixer au sol pour les installations en voirie, plus robuste encore que la borne B2B, souvent en métal et pas en plastique, équipée également de compteur d’énergie, souvent disponible avec 2 points de charge pour 2 places de parking, et pouvant parfois accueillir le compteur linky en partie basse.
 
-***Borne de voirie de marque G2, acquis par TotalEnergies en 2018***
+_**Borne de voirie de marque G2, acquis par TotalEnergies en 2018**_
 
 Cette segmentation n’est pas systématique chez les constructeurs, mais reste assez répandue. Certains constructeurs font le choix d’un seul de ces segments, d’autres 2, d’autres 3, il n’y a pas en soit de mauvaise pratique.
 
@@ -128,7 +128,7 @@ Aujourd’hui les bornes viennent essentiellement d’Europe (étendue à la Tur
 
 ### b. La famille des bornes DC
 
-*Vocabulaire : par soucis d'améliorer la lecture, j'utiliserai dans ce chapitre le terme « **inverter** » utilisé dans l'industrie pour parler des modules de conversion de puissance AC - DC.*
+_Vocabulaire : par soucis d'améliorer la lecture, j'utiliserai dans ce chapitre le terme « **inverter** » utilisé dans l'industrie pour parler des modules de conversion de puissance AC - DC._
 
 De même que pour les bornes AC, les bornes DC ont une segmentation par gamme de puissance, même si cette segmentation tend à disparaitre avec les années.
 
@@ -140,7 +140,7 @@ De même que pour les bornes AC, les bornes DC ont une segmentation par gamme de
 
 L’organisation CharIn, issue d’un consortium principalement de constructeurs allemands, et ayant standardisé le connecteur de charge DC « CCS », avait défini des classes de charge DC pour aider le marché à se structurer :
 
-<div class="table-wrap">
+<section class="table-wrap" tabindex="0" aria-label="Tableau : Classes de charge DC définies par CharIN">
 <table>
 <caption class="visually-hidden">Classes de charge DC définies par CharIN</caption>
 <thead>
@@ -153,9 +153,9 @@ L’organisation CharIn, issue d’un consortium principalement de constructeurs
 <tr><th scope="row">HPC</th><td>High Power Charge</td><td>≥150kW</td></tr>
 </tbody>
 </table>
-</div>
+</section>
 
-***\* : les puristes souligneront que ces classes sont en réalité plus complexes dans leur spécification, il y a en effet des courbes courant / tension, et même sur certaines classes l’usage de la température.***
+_**\* : les puristes souligneront que ces classes sont en réalité plus complexes dans leur spécification, il y a en effet des courbes courant / tension, et même sur certaines classes l’usage de la température.**_
 
 Les bornes 24kW permettaient aux concessionnaires automobiles de s’équiper pour un « prix assez modique » en bornes puissantes pour un service de charge adapté à leur usage (charge AC pas assez rapide).
 
@@ -167,7 +167,7 @@ Les bornes 175kW étaient le choix premium, ce qui se faisait de mieux à l’é
 ![Borne ABB 50kW modèle Terra54](../../assets/images/articles/abb-terra54-shrink.webp)
 ![Borne EVBOX 175kW modèle Ultroniq](../../assets/images/articles/evbox-ultroniq.webp)
 
-***De gauche à droite : Borne IES 24kW modèle Keywatt W24 · Borne ABB 50kW modèle Terra54 · Borne EVBOX 175kW modèle Ultroniq***
+_**De gauche à droite : Borne IES 24kW modèle Keywatt W24 · Borne ABB 50kW modèle Terra54 · Borne EVBOX 175kW modèle Ultroniq**_
 
 A partir des années 2020, le marché s’est structuré autour de la disponibilité des inverters sous forme de racks standards. En fonction des fabricants, on retrouvait des modèles de 12,5kW, 20kW, 25kW, 30kW, ou 40kW. Plusieurs formes de racks existent, cependant la gamme reste étroite. La segmentation des puissances des bornes s’est alors adaptée à ce marché. Par exemple, on trouve ainsi maintenant principalement 2 catégories de bornes de classe FC selon CharIn (appelées « bornes rapides » en France) :
 
@@ -180,7 +180,7 @@ Exemples d'inverters du marché, approximativement à l'échelle :
 ![Module 30kW du fabricant français WATT&WELL](../../assets/images/articles/wattandwell-30kw.webp)
 ![Module 40kW du fabricant chinois SINEXCEL](../../assets/images/articles/sinexcel-ser40kw-series.webp)
 
-***De gauche à droite : Module 20kW du fabricant chinois INFY POWER · Module 30kW du fabricant français WATT&WELL · Module 40kW du fabricant chinois SINEXCEL***
+_**De gauche à droite : Module 20kW du fabricant chinois INFY POWER · Module 30kW du fabricant français WATT&WELL · Module 40kW du fabricant chinois SINEXCEL**_
 
 On retrouve évidemment cette même segmentation sur les bornes plus puissantes, HPC en particulier, avec néanmoins un tropisme lié à un fabricant ayant une forte emprise sur le marché européen : Alpitronic. Et il se trouve qu’Alpitronic a fait un choix assez différent sur ses inverters en optant pour des gros racks, jusqu'à présent non-standards :
 

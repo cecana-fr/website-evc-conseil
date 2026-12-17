@@ -1,10 +1,10 @@
 ---
-title: "La recharge sous le prisme des usages"
-description: "Comprendre le marché de la recharge des véhicules électriques - Chapitre 2/4"
+title: 'La recharge sous le prisme des usages'
+description: 'Comprendre le marché de la recharge des véhicules électriques - Chapitre 2/4'
 pubDate: 2025-06-02
 author: Franck MARTIN
 cover: ../../assets/images/ax-edf.webp
-coverAlt: "Photographie d’archive : recharge d’une voiture électrique à une borne en voirie"
+coverAlt: 'Photographie d’archive : recharge d’une voiture électrique à une borne en voirie'
 chapter: 2
 ---
 
@@ -40,7 +40,7 @@ En France, vous avez pu observer dans les années 2015 – 2020 des bornes de ch
 
 ![Station Izivia Corri-Door en 2020](../../assets/images/articles/izivia-corri-door-shrink.webp)
 
-***Station Izivia Corri-Door en 2020***
+_**Station Izivia Corri-Door en 2020**_
 
 A partir de 2020 le déploiement s’est accéléré et l’intégralité des stations-services d’autoroute sont aujourd’hui équipées d’un nombre important de bornes de charge rapide, ou haute puissance, souvent une dizaine de points de charge.
 
@@ -48,7 +48,7 @@ Ces bornes de charge – bien que ne permettant pas « un plein » aussi rapide 
 
 ![Station Ionity en 2024](../../assets/images/articles/ionity-shrink.webp)
 
-***Station Ionity en 2024***
+_**Station Ionity en 2024**_
 
 Ces stations de recharge rapide représentent un investissement financier important pour les opérateurs. En effet les bornes de charge sont coûteuses, principalement en raison des modules de conversion de puissance AC-DC qu’elles embarquent. Pour donner un ordre de grandeur : une station de charge équipée de 10 points de charge haute puissance coûte – en dehors du terrain et de la maintenance – environ 1 000 000 €, les bornes représentant à elles seules la moitié de ce coût.
 
@@ -76,7 +76,7 @@ Les institutions publiques déploient néanmoins quelques chargeurs de puissance
 
 ![Station à Paris opérée par TotalEnergies](../../assets/images/articles/belib-shrink.webp)
 
-***Station à Paris opérée par TotalEnergies***
+_**Station à Paris opérée par TotalEnergies**_
 
 Dans ce contexte de charge lente, les tickets de sessions de charge sont particulièrement bas : ils dépassent rarement 10 euros. Par exemple : pour une charge de 2h avec une Peugeot e-208 standard, à un tarif voirie de 0,40€/kWh, le ticket sera à 6€.
 
@@ -86,7 +86,7 @@ Le faible revenu généré par ticket, couplé à un volume limité de transacti
 
 Pour contourner ce problème, l’ensemble de l’industrie de la recharge s’est développé depuis ses origines avec un système de badges de mobilité. Historiquement, chaque entité déployant des bornes de charge en voirie mettait à disposition de ses usagers des badges RFID (même technologie que les étiquettes de vêtement ou les badges d’entreprise, de cantine, de piscine ou de bibliothèque…)
 
-***Badge proposé par le fabricant Hager***
+_**Badge proposé par le fabricant Hager**_
 
 Chaque badge était associé à un compte bancaire d’usager, et à chaque contrôle de badge avant session de charge, la session était automatiquement associée à l’usager. Ce dernier était ensuite débité régulièrement (… mensuellement) par prélèvements donc sans frais bancaire. Ce mécanisme, bien moins cher que les terminaux de paiement a permis le fonctionnement des transactions pendant des années… et cela fonctionne toujours (très bien) aujourd’hui !
 
@@ -138,14 +138,14 @@ Ce contexte est donc propice aux stations de charge sur lesquelles on va trouver
 - La puissance moyenne autour de 50kW
 - Et la charge lente sans convertisseur AC-DC intégré : de 7 à 22kW
 
-***Station Carrefour opérée par Allego, il y a ici des bornes AC 22kW, et DC 150kW***
+_**Station Carrefour opérée par Allego, il y a ici des bornes AC 22kW, et DC 150kW**_
 
 En général, on retrouve alors 2 prix (parfois 3) :
 
 - Un prix « charge AC » ou charge lente (moins de 50kW), autour de 0,30€/kWh
 - Un prix « charge DC » ou charge rapide (50kW ou plus), autour de 0,45€/kWh
 
-*Prix constatés en mai 2025. Le prix fluctuant régulièrement, mais l’écart entre les 2 prix restant plutôt stable dans le temps entre 0,10 et 0,20€/kWh*
+_Prix constatés en mai 2025. Le prix fluctuant régulièrement, mais l’écart entre les 2 prix restant plutôt stable dans le temps entre 0,10 et 0,20€/kWh_
 
 **En résumé :**
 
@@ -163,7 +163,7 @@ En pratique, c’est assez faux : bien qu’on puisse brancher sa voiture à une
 
 Cela fonctionne néanmoins très bien, à condition d’en accepter la limitation de puissance : 2,3 à 3,7kW maximum. C’est acceptable pour certains, d’autres pas : cela peut nécessiter 20h ou plus pour recharger complètement son véhicule. Pour une part importante des usagers, c’est un back-up, de l’à-point.
 
-***Cable de charge pour prise domestique***
+_**Cable de charge pour prise domestique**_
 
 Pour les usagers ayant besoin de charger plus vite, il existe principalement 3 niveaux de puissance :
 

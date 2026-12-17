@@ -1,5 +1,6 @@
 import { copyFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
+import { satteri } from '@astrojs/markdown-satteri';
 import sitemap from '@astrojs/sitemap';
 import { defineConfig, fontProviders } from 'astro/config';
 
@@ -19,7 +20,7 @@ export default defineConfig({
   },
   markdown: {
     // Keep the author's quotes and apostrophes as written.
-    smartypants: false,
+    processor: satteri({ features: { smartPunctuation: false } }),
   },
   image: {
     // Every <Image> and every Markdown image gets srcset/sizes and responsive styles.
@@ -33,7 +34,9 @@ export default defineConfig({
       cssVariable: '--font-display',
       fallbacks: ['sans-serif'],
       // Static font file: SemiBold (600) Italic only.
-      options: { variants: [{ src: ['./src/assets/fonts/biomew-semibold-italic.woff2'], weight: 600, style: 'italic' }] },
+      options: {
+        variants: [{ src: ['./src/assets/fonts/biomew-semibold-italic.woff2'], weight: 600, style: 'italic' }],
+      },
     },
     {
       provider: fontProviders.local(),
@@ -41,7 +44,9 @@ export default defineConfig({
       cssVariable: '--font-body',
       fallbacks: ['sans-serif'],
       // Static font file: Regular (400) only. Bold text is synthesised by the browser.
-      options: { variants: [{ src: ['./src/assets/fonts/avenir-next-lt-pro-regular.woff2'], weight: 400, style: 'normal' }] },
+      options: {
+        variants: [{ src: ['./src/assets/fonts/avenir-next-lt-pro-regular.woff2'], weight: 400, style: 'normal' }],
+      },
     },
   ],
   integrations: [

@@ -1,10 +1,10 @@
 ---
-title: "Quelle puissance de bornes de charge AC choisir pour une Infrastructure de Recharge pro ?"
+title: 'Quelle puissance de bornes de charge AC choisir pour une Infrastructure de Recharge pro ?'
 description: "Alors que les véhicules disposent de puissance de charge de 7, 11 ou 22kW, et que les bornes existent en 7, 11 et 22kW, que choisir et pourquoi ?\nOn vous aide à comprendre pour faire un choix éclairé."
 pubDate: 2026-11-23
 author: Franck MARTIN
 cover: ../../assets/images/aide-installation-entreprise-bq9fl82i.webp
-coverAlt: "Bornes de recharge AC alignées sur un parking d’entreprise"
+coverAlt: 'Bornes de recharge AC alignées sur un parking d’entreprise'
 ---
 
 <span id="r-5"></span>Trois thématiques sont à distinguer :
@@ -72,7 +72,7 @@ Ainsi, en tenant compte des exceptions / subtilités techniques énoncés, le ta
 
 (les puissances de charge admissibles sont indiquées en bleu)
 
-<div class="table-wrap">
+<section class="table-wrap" tabindex="0" aria-label="Tableau : Puissance de charge réelle selon la borne et le chargeur embarqué">
 <table>
 <caption class="visually-hidden">Puissance de charge réelle selon la borne et le chargeur embarqué</caption>
 <thead>
@@ -85,7 +85,7 @@ Ainsi, en tenant compte des exceptions / subtilités techniques énoncés, le ta
 <tr><th scope="row">22kW (32A sur 3 phases)</th><td>Triphasé</td><td class="hl">7,4kW</td><td class="hl">11kW</td><td class="hl">22kW</td></tr>
 </tbody>
 </table>
-</div>
+</section>
 
 \* : à condition que le chargeur embarqué dispose de la compatibilité de recharge monophasée à 32A
 
@@ -93,7 +93,7 @@ Ainsi, en tenant compte des exceptions / subtilités techniques énoncés, le ta
 
 Les choix des constructeurs de véhicules électriques ont varié dans le temps concernant la puissance des chargeurs embarqués qu’ils intégraient dans leurs modèles de véhicules. Les chiffres du parc roulant sont ainsi assez différents des chiffres des modèles que vous pouvez trouver sur le marché aujourd’hui en 2026. Le tableau suivant en dresse la situation :
 
-<div class="table-wrap">
+<section class="table-wrap" tabindex="0" aria-label="Tableau : Répartition du parc par puissance de chargeur embarqué en 2026">
 <table>
 <caption class="visually-hidden">Répartition du parc par puissance de chargeur embarqué en 2026</caption>
 <thead>
@@ -106,7 +106,7 @@ Les choix des constructeurs de véhicules électriques ont varié dans le temps 
 <tr><th scope="row">22kW</th><td>17%</td><td>7%</td></tr>
 </tbody>
 </table>
-</div>
+</section>
 
 ### d. Quel est le meilleur choix finalement ?
 

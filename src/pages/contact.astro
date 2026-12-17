@@ -10,32 +10,82 @@ import SiteLayout from '../layouts/SiteLayout.astro';
   description="Contactez EVC Conseil, expert indépendant des infrastructures de recharge pour véhicules électriques."
 >
   <section class="contact-hero" aria-labelledby="contact-title">
-    <Image class="hero-bg" src={backgroundPistache1FromPptImg} widths={[640, 1024, 1600]} sizes="100vw" alt="" loading="eager" fetchpriority="high"/>
+    <Image
+      class="hero-bg"
+      src={backgroundPistache1FromPptImg}
+      widths={[640, 1024, 1600]}
+      sizes="100vw"
+      alt=""
+      loading="eager"
+      fetchpriority="high"
+    />
     <div class="wrap">
       <h1 id="contact-title">Contact</h1>
-      <p class="lead">Pour toute question sur mes services, contactez-moi via le formulaire ci-dessous, par <a href={`mailto:${contact.email}`}>mail</a> ou <a href={contact.linkedin} rel="noopener">linkedin</a></p>
+      <p class="lead">
+        Pour toute question sur mes services, contactez-moi via le formulaire ci-dessous, par{' '}
+        <a href={`mailto:${contact.email}`}>mail</a> ou{' '}
+        <a href={contact.linkedin} rel="noopener">
+          linkedin
+        </a>
+      </p>
 
       <div class="form-panel">
-        <form id="contact-form" action={osforms.endpoint} method="post" aria-labelledby="contact-title" aria-describedby="form-required">
-          <p id="form-required" class="form-note">Les champs marqués d’un astérisque sont obligatoires.</p>
+        <form
+          id="contact-form"
+          action={osforms.endpoint}
+          method="post"
+          aria-labelledby="contact-title"
+          aria-describedby="form-required"
+        >
+          <p id="form-required" class="form-note">
+            Les champs marqués d’un astérisque sont obligatoires.
+          </p>
           <div class="field">
             <label for="full-name">Votre nom*</label>
-            <input id="full-name" name="name" autocomplete="name" placeholder="Entrez votre nom ici" maxlength="100" required />
+            <input
+              id="full-name"
+              name="name"
+              type="text"
+              autocomplete="name"
+              placeholder="Entrez votre nom ici"
+              maxlength="100"
+              required
+            />
           </div>
           <div class="field">
             <label for="email">Votre adresse e-mail*</label>
-            <input id="email" name="email" type="email" autocomplete="email" placeholder="Entrez votre e-mail ici" maxlength="180" required />
+            <input
+              id="email"
+              name="email"
+              type="email"
+              autocomplete="email"
+              placeholder="Entrez votre e-mail ici"
+              maxlength="180"
+              required
+            />
           </div>
           <div class="field">
             <label for="message">Votre message*</label>
-            <textarea id="message" name="message" rows="4" placeholder="Décrivez votre besoin ici" maxlength="2000" required></textarea>
+            <textarea
+              id="message"
+              name="message"
+              rows="4"
+              placeholder="Décrivez votre besoin ici"
+              maxlength="2000"
+              required
+            ></textarea>
           </div>
           <div class="visually-hidden" aria-hidden="true">
             <label for="contact-website">Ne pas remplir ce champ</label>
-            <input id="contact-website" name={osforms.honeypot} tabindex="-1" autocomplete="off" />
+            <input id="contact-website" name={osforms.honeypot} type="text" tabindex="-1" autocomplete="off" />
           </div>
-          <button class="pill" type="submit">Envoyer votre demande</button>
-          <p class="form-note">Vos données servent uniquement à répondre à votre demande. Voir la page <a href="/confidentialite/">Confidentialité</a>.</p>
+          <button class="pill" type="submit">
+            Envoyer votre demande
+          </button>
+          <p class="form-note">
+            Vos données servent uniquement à répondre à votre demande. Voir la page{' '}
+            <a href="/confidentialite/">Confidentialité</a>.
+          </p>
         </form>
         <p class="form-status" role="status" id="contact-status" tabindex="-1"></p>
       </div>
@@ -83,21 +133,85 @@ import SiteLayout from '../layouts/SiteLayout.astro';
 </script>
 
 <style>
-  .contact-hero { position: relative; padding-block: 2.5rem 3rem; overflow: hidden; text-align: center; }
-  .contact-hero :global(.hero-bg) { opacity: 0.95; }
-  .contact-hero .wrap { position: relative; }
-  .contact-hero h1 { font-family: inherit; font-weight: 400; color: var(--green-dark); }
-  .lead { color: var(--green-dark); max-width: 30rem; margin: 0 auto 1.5rem; font-size: 1.05rem; }
-  .lead a { color: inherit; }
-  .form-panel { max-width: 38rem; margin-inline: auto; padding: 1.5rem 1.75rem; background: #fff; border-radius: 1rem; text-align: left; }
-  form { display: grid; gap: 1rem; }
-  .field { display: grid; gap: 0.35rem; }
-  .field label { color: var(--green); font-size: 0.85rem; }
-  .field input, .field textarea { width: 100%; padding: 0.7rem 0.75rem; border: 1px solid #7a8289; border-radius: 0.5rem; font: inherit; color: inherit; }
-  .field textarea { resize: vertical; min-height: 6rem; }
-  button { justify-self: center; cursor: pointer; font-size: 1.05rem; }
-  button:disabled { opacity: 0.6; cursor: progress; }
-  .form-note { font-size: 0.8rem; color: #4a4c52; }
-  .form-status:empty { display: none; }
-  .form-status { margin-top: 1rem; font-weight: 700; color: var(--green); text-align: center; }
+  .contact-hero {
+    position: relative;
+    padding-block: 2.5rem 3rem;
+    overflow: hidden;
+    text-align: center;
+  }
+  .contact-hero :global(.hero-bg) {
+    opacity: 0.95;
+  }
+  .contact-hero .wrap {
+    position: relative;
+  }
+  .contact-hero h1 {
+    font-family: inherit;
+    font-weight: 400;
+    color: var(--green-dark);
+  }
+  .lead {
+    color: var(--green-dark);
+    max-width: 30rem;
+    margin: 0 auto 1.5rem;
+    font-size: 1.05rem;
+  }
+  .lead a {
+    color: inherit;
+  }
+  .form-panel {
+    max-width: 38rem;
+    margin-inline: auto;
+    padding: 1.5rem 1.75rem;
+    background: #fff;
+    border-radius: 1rem;
+    text-align: left;
+  }
+  form {
+    display: grid;
+    gap: 1rem;
+  }
+  .field {
+    display: grid;
+    gap: 0.35rem;
+  }
+  .field label {
+    color: var(--green);
+    font-size: 0.85rem;
+  }
+  .field input,
+  .field textarea {
+    width: 100%;
+    padding: 0.7rem 0.75rem;
+    border: 1px solid #7a8289;
+    border-radius: 0.5rem;
+    font: inherit;
+    color: inherit;
+  }
+  .field textarea {
+    resize: vertical;
+    min-height: 6rem;
+  }
+  button {
+    justify-self: center;
+    cursor: pointer;
+    font-size: 1.05rem;
+  }
+  button:disabled {
+    opacity: 0.6;
+    cursor: progress;
+  }
+  .form-note {
+    font-size: 0.8rem;
+    color: #4a4c52;
+  }
+  .form-status:empty {
+    display: none;
+  }
+  .form-status {
+    margin-top: 1rem;
+    font-weight: 700;
+    color: var(--green);
+    text-align: center;
+  }
 </style>

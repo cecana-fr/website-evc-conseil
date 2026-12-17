@@ -3,20 +3,45 @@ import { contact } from '../content/site';
 import SiteLayout from '../layouts/SiteLayout.astro';
 ---
 
-<SiteLayout title="Confidentialité | EVC Conseil" description="Informations sur l’utilisation des données lorsque vous contactez EVC Conseil.">
+<SiteLayout
+  title="Confidentialité | EVC Conseil"
+  description="Informations sur l’utilisation des données lorsque vous contactez EVC Conseil."
+>
   <article class="wrap legal-page">
     <h1>Confidentialité</h1>
     <h2>Vos demandes de contact</h2>
-    <p>Le formulaire de contact transmet votre nom, votre adresse e-mail et votre message à CECANA. Ces informations servent uniquement à répondre à votre demande et à échanger avec vous. Elles sont conservées jusqu’à leur suppression par CECANA.</p>
+    <p>
+      Le formulaire de contact transmet votre nom, votre adresse e-mail et votre message à CECANA. Ces informations
+      servent uniquement à répondre à votre demande et à échanger avec vous. Elles sont conservées jusqu’à leur
+      suppression par CECANA.
+    </p>
     <h2>Prestataires recevant vos demandes</h2>
     <p>Deux prestataires interviennent dans la transmission du formulaire&nbsp;:</p>
     <ul>
-      <li><strong>OSForms</strong> reçoit et enregistre les demandes envoyées depuis le formulaire. Consultez sa <a href="https://osforms.com/privacy">politique de confidentialité</a>.</li>
-      <li><strong>Resend</strong> (Plus Five Five, Inc., États-Unis) envoie à CECANA l’e-mail de notification contenant votre demande. Resend traite les données aux États-Unis. Ces transferts sont encadrés par les clauses contractuelles types de la Commission européenne et par le Data Privacy Framework UE–États-Unis, selon son <a href="https://resend.com/legal/dpa">accord de traitement des données</a>. Consultez sa <a href="https://resend.com/legal/privacy-policy">politique de confidentialité</a>.</li>
+      <li>
+        <strong>OSForms</strong> reçoit et enregistre les demandes envoyées depuis le formulaire. Consultez sa{' '}
+        <a href="https://osforms.com/privacy">politique de confidentialité</a>.
+      </li>
+      <li>
+        <strong>Resend</strong> (Plus Five Five, Inc., États-Unis) envoie à CECANA l’e-mail de notification contenant
+        votre demande. Resend traite les données aux États-Unis. Ces transferts sont encadrés par les clauses
+        contractuelles types de la Commission européenne et par le Data Privacy Framework UE–États-Unis, selon son{' '}
+        <a href="https://resend.com/legal/dpa">accord de traitement des données</a>. Consultez sa{' '}
+        <a href="https://resend.com/legal/privacy-policy">politique de confidentialité</a>.
+      </li>
     </ul>
     <h2>Navigation sur le site</h2>
-    <p>Le site n’utilise aucun outil de suivi d’audience. L’hébergement est assuré par GitHub Pages. Consultez la <a href="https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement">déclaration de confidentialité de GitHub</a> pour en savoir plus sur ses traitements.</p>
+    <p>
+      Le site n’utilise aucun outil de suivi d’audience. L’hébergement est assuré par GitHub Pages. Consultez la{' '}
+      <a href="https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement">
+        déclaration de confidentialité de GitHub
+      </a>{' '}
+      pour en savoir plus sur ses traitements.
+    </p>
     <h2>Vos questions et vos droits</h2>
-    <p>Pour toute question sur vos données ou pour exercer vos droits, contactez CECANA à <a href={`mailto:${contact.email}`}>{contact.email}</a>.</p>
+    <p>
+      Pour toute question sur vos données ou pour exercer vos droits, contactez CECANA à{' '}
+      <a href={`mailto:${contact.email}`}>{contact.email}</a>.
+    </p>
   </article>
 </SiteLayout>

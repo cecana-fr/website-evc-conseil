@@ -5,21 +5,19 @@ Site web d’EVC Conseil (https://evc-conseil.fr), construit avec Astro et dépl
 ## Développement
 
 ```sh
-mise install        # Node et npm aux versions de mise.toml
+mise install        # Node, npm et outils de contrôle aux versions de mise.toml
 npm ci
 npm run dev         # serveur local
-npm run check       # astro check (types, composants)
-npm run build       # génère dist/
-npm test            # vérifie dist/ : liens, ressources, ancres, sitemap, anciennes URL
+npm run validate    # check, lint, build, test, test:e2e
 ```
 
-La CI (`.github/workflows/ci.yml`) exécute `check`, `build` et `test` sur chaque pull request, y compris celles de Dependabot. Le déploiement (`deploy.yml`) refait les mêmes contrôles avant de publier `main`.
+Le détail des contrôles, de la CI et du cycle de contribution est dans [`CONTRIBUTING.md`](CONTRIBUTING.md) ; les consignes pour les agents dans [`AGENTS.md`](AGENTS.md). Voir aussi [`SECURITY.md`](SECURITY.md), [`PROPRIETE-INTELLECTUELLE.md`](PROPRIETE-INTELLECTUELLE.md) et [`CHANGELOG.md`](CHANGELOG.md).
 
 ## Contenu
 
 - Pages : `src/pages/`. Données partagées (e-mail, LinkedIn, OSForms, navigation) : `src/content/site.ts`.
 - Articles : `src/content/articles/*.md`, en Markdown. Le nom du fichier est l’URL de l’article, à ne pas renommer (référencement). Le front matter est validé par `src/content.config.ts` : `cover` (image dans `src/assets/images/`) et `coverAlt`. Les ancres de l’ancien site (`r-1`, `r-1-1`…) sont des `<span id>` placés au début du titre ou du paragraphe visé ; `npm test` vérifie le texte sur lequel chacune tombe.
-  - Sous-titre `##`, sous-partie `###`, encadré vert `>`, légende `***texte***`.
+  - Sous-titre `##`, sous-partie `###`, encadré vert `>`, légende `_**texte**_`.
   - Image : `![texte alternatif](../../assets/images/articles/fichier.webp)`. Plusieurs images dans le même paragraphe (une par ligne) forment une galerie sur une ligne, légendée par le paragraphe suivant.
   - Seuls les tableaux restent en HTML (légende accessible, cellules fusionnées, mise en évidence `class="hl"`).
 - Images : toutes dans `src/assets/images/`, optimisées par Astro (`srcset`, empreinte dans le nom, erreur de build si une image manque). `public/` ne contient que `favicon.svg` et `robots.txt`.
@@ -37,14 +35,14 @@ Le formulaire poste vers l’endpoint défini dans `src/content/site.ts`. Avec J
 
 Réglages à faire dans le tableau de bord OSForms avant la mise en ligne :
 
-| Réglage | Valeur |
-|---|---|
-| Endpoint | remplacer `EVC_CONSEIL_FORM_ID` dans `src/content/site.ts` |
-| Redirect URL | `https://evc-conseil.fr/contact/merci/` |
-| Allowed origins | `https://evc-conseil.fr` |
-| Honeypot field | `_gotcha` (doit correspondre à `osforms.honeypot`) |
-| Rate limit | limite par IP, par exemple 5 envois par heure |
-| Notifications | clé Resend et adresse de réception `contact@evc-conseil.fr` |
+| Réglage         | Valeur                                                      |
+| --------------- | ----------------------------------------------------------- |
+| Endpoint        | remplacer `EVC_CONSEIL_FORM_ID` dans `src/content/site.ts`  |
+| Redirect URL    | `https://evc-conseil.fr/contact/merci/`                     |
+| Allowed origins | `https://evc-conseil.fr`                                    |
+| Honeypot field  | `_gotcha` (doit correspondre à `osforms.honeypot`)          |
+| Rate limit      | limite par IP, par exemple 5 envois par heure               |
+| Notifications   | clé Resend et adresse de réception `contact@evc-conseil.fr` |
 
 Recette après réglage :
 
