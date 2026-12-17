@@ -48,7 +48,20 @@ chapter: 4
 <h2 class="accent">b. La famille des bornes DC</h2>
 <p><em>Vocabulaire : par soucis d'améliorer la lecture, j'utiliserai dans ce chapitre le terme « </em><strong><em>inverter </em></strong><em>» utilisé dans l'industrie pour parler des modules de conversion de puissance AC - DC.</em></p><p class="large">De même que pour les bornes AC, les bornes DC ont une segmentation par gamme de puissance, même si cette segmentation tend à disparaitre avec les années.</p><p>« Aux origines » soit dans les années 2015 – 2020, il y avait 3 familles :</p><ul><li>Les bornes 24kW</li><li>Les bornes 50kW</li><li>Les bornes Haute Puissance, en général 175kW</li></ul>
 <p class="large">L’organisation CharIn, issue d’un consortium principalement de constructeurs allemands, et ayant standardisé le connecteur de charge DC « CCS », avait défini des classes de charge DC pour aider le marché à se structurer :</p>
-<img src="/images/charin-classes-dc.webp" alt="" width="1559" height="338" loading="lazy" decoding="async" />
+<div class="table-wrap">
+<table>
+<caption class="visually-hidden">Classes de charge DC définies par CharIN</caption>
+<thead>
+<tr><th scope="col">Classe</th><th scope="col">Signification</th><th scope="col">Puissance minimum *</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">DC</th><td>Direct Current</td><td>≥8kW</td></tr>
+<tr><th scope="row">FC</th><td>Fast Charge</td><td>≥50kW</td></tr>
+<tr><th scope="row">UFC</th><td>Ultra-Fast Charge</td><td>≥100kW</td></tr>
+<tr><th scope="row">HPC</th><td>High Power Charge</td><td>≥150kW</td></tr>
+</tbody>
+</table>
+</div>
 <p class="large"><strong><em>* : les puristes souligneront que ces classes sont en réalité plus complexes dans leur spécification, il y a en effet des courbes courant / tension, et même sur certaines classes l’usage de la température.</em></strong></p>
 <p class="large">Les bornes 24kW permettaient aux concessionnaires automobiles de s’équiper pour un « prix assez modique » en bornes puissantes pour un service de charge adapté à leur usage (charge AC pas assez rapide).</p><p class="large">Les bornes 50kW étaient un choix raisonnable prix / puissance pour les stations de charge sur autoroute, en particulier dans un contexte où peu de véhicules avaient une puissance de charge significativement supérieure.</p><p class="large">Les bornes 175kW étaient le choix premium, ce qui se faisait de mieux à l’époque, assurant aux possesseurs des véhicules les plus haut de gamme d'atteindre leur puissance max de charge.</p>
 <div class="gallery">

@@ -210,3 +210,11 @@ address { font-style: normal; }
 @media (max-width: 32rem) {
   .steps, .cards { grid-template-columns: 1fr; }
 }
+
+/* Tables in articles */
+.table-wrap { overflow-x: auto; margin-block: 1.25rem; }
+.article-body table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.article-body th, .article-body td { padding: 0.5rem 0.75rem; border: 1px solid #9aa39d; text-align: center; vertical-align: top; }
+.article-body thead th { background: var(--sage-light); color: var(--green); }
+.article-body tbody th { font-weight: 400; text-align: left; }
+.article-body .hl { color: #0a6f9e; }

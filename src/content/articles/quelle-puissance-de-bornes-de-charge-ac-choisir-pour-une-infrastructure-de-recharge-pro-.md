@@ -18,15 +18,41 @@ cover: /images/aide-installation-entreprise-bq9fl82i.webp
 <p>Pour une batterie plus petite, le temps de charge complète à puissance équivalente aurait été plus courte.</p><p>La batterie des véhicules électriques étant rarement à 0%, les rouleurs électriques finissent en général par utiliser un autre indicateur lorsqu’ils se rechargent : le nombre de km récupérés par heure de charge.</p><p>Exemple avec un véhicule consommant 18kWh/100km en usage mixte récupèrera en 1 heure de charge à 11kW :</p>
 <div class="ta-center"><p>Distance récupérée = 100 x 11 / 18 = 61 km/heure</p></div>
 <p class="accent"><strong>b. Puissance de charge en fonction du couple véhicule – borne </strong></p>
-<p>Dans le domaine des bornes de charge AC, il existe 3 niveaux de puissance :</p><ul><li>Les bornes 7,4kW</li><li>Les bornes 11kW</li><li>Les bornes 22kW</li></ul><p>Une borne 7,4kW distribue 32A sur 1 phase =&gt; 32A x 230V x1 = 7,4kW</p><p>Une borne 11kW distribue 16A par phase sur 3 phases =&gt; 16A x 230V x3 = 11kW</p><p>Une borne 22kW distribue 32A par phase sur 3 phases =&gt; 32A x 230V x3 = 22kW</p><p>Du côté des véhicules, les « chargeurs embarqués » réalisant la conversion de puissance AC =&gt; DC (car la batterie ne stocke l’énergie qu’en DC) existent également en 3 niveaux de puissance :</p><ul><li>7,4kW</li><li>11kW</li><li>22kW</li></ul><p>Il existe à la marge quelques chargeurs embarqués aux puissances différentes (en général situé entre 3 et 6kW). Ils sont moins fréquents que les 3 autres, mais présentent néanmoins une part de marché qu’on ne peut ignorer.</p><p>La règle de base est de considérer que la puissance de charge correspond au minimum du coupe « borne + chargeur embarqué ». Exemple : avec un véhicule au chargeur embarqué de 7,4kW branché sur une borne 22kW, la puissance de charge sera de 7,4kW.</p><p>Attention on parle ici en réalité de puissance de charge maximum admissible : en effet sous certaines conditions indépendantes de la borne et du chargeur embarqué, la puissance réelle peut être inférieure. Les deux conditions les plus fréquentes à cette limitation conjoncturelle sont :</p><ul><li>La température de la batterie trop basse</li><li>Le % de charge de la batterie très proche de 0 ou de 100%</li></ul><p>En complément de la règle de base énoncée ci-dessus, une complexité s’ajoute dans certains cas : un chargeur embarqué 11kW peut « prendre » 16A par phase, donc face à une borne 7,4kW il ne pourra prendre en principe que 16A sur 1 phase, soit une charge à 3,7kW. Pour autant, certains chargeurs embarqués 11kW modernes savent prendre 32A sur 1 phase en répartissant le courant sur leurs 3 phases internes, ce qui permet d’exploiter pleinement les 7,4kW de la borne. Voir * dans le tableau ci-après.</p><p>Ainsi, en tenant compte des exceptions / subtilités techniques énoncés, le tableau ci-après présente la table de correspondance des puissances de charge réelles admissibles en fonction des spécifications techniques de la borne et du chargeur embarqué :</p><p>(les puissances de charge admissibles sont indiquées en bleu)</p>
-<img src="/images/capture-d-ecran-2026-11-19-233102.webp" alt="" width="1600" height="525" loading="lazy" decoding="async" />
+<p>Dans le domaine des bornes de charge AC, il existe 3 niveaux de puissance :</p><ul><li>Les bornes 7,4kW</li><li>Les bornes 11kW</li><li>Les bornes 22kW</li></ul><p>Une borne 7,4kW distribue 32A sur 1 phase =&gt; 32A x 230V x1 = 7,4kW</p><p>Une borne 11kW distribue 16A par phase sur 3 phases =&gt; 16A x 230V x3 = 11kW</p><p>Une borne 22kW distribue 32A par phase sur 3 phases =&gt; 32A x 230V x3 = 22kW</p><p>Du côté des véhicules, les « chargeurs embarqués » réalisant la conversion de puissance AC =&gt; DC (car la batterie ne stocke l’énergie qu’en DC) existent également en 3 niveaux de puissance :</p><ul><li>7,4kW</li><li>11kW</li><li>22kW</li></ul><p>Il existe à la marge quelques chargeurs embarqués aux puissances différentes (en général situé entre 3 et 6kW). Ils sont moins fréquents que les 3 autres, mais présentent néanmoins une part de marché qu’on ne peut ignorer.</p><p>La règle de base est de considérer que la puissance de charge correspond au minimum du coupe « borne + chargeur embarqué ». Exemple : avec un véhicule au chargeur embarqué de 7,4kW branché sur une borne 22kW, la puissance de charge sera de 7,4kW.</p><p>Attention on parle ici en réalité de puissance de charge maximum admissible : en effet sous certaines conditions indépendantes de la borne et du chargeur embarqué, la puissance réelle peut être inférieure. Les deux conditions les plus fréquentes à cette limitation conjoncturelle sont :</p><ul><li>La température de la batterie trop basse</li><li>Le % de charge de la batterie très proche de 0 ou de 100%</li></ul><p>En complément de la règle de base énoncée ci-dessus, une complexité s’ajoute dans certains cas : un chargeur embarqué 11kW peut « prendre » 16A par phase, donc face à une borne 7,4kW il ne pourra prendre en principe que 16A sur 1 phase, soit une charge à 3,7kW. Pour autant, certains chargeurs embarqués 11kW modernes savent prendre 32A sur 1 phase en répartissant le courant sur leurs 3 phases internes, ce qui permet d’exploiter pleinement les 7,4kW de la borne. Voir * dans le tableau ci-après.</p><p>Ainsi, en tenant compte des exceptions / subtilités techniques énoncés, le tableau ci-après présente la table de correspondance des puissances de charge réelles admissibles en fonction des spécifications techniques de la borne et du chargeur embarqué :</p><p class="hl">(les puissances de charge admissibles sont indiquées en bleu)</p>
+<div class="table-wrap">
+<table>
+<caption class="visually-hidden">Puissance de charge réelle selon la borne et le chargeur embarqué</caption>
+<thead>
+<tr><th scope="col" rowspan="2">Puissance de la borne</th><th scope="col" rowspan="2">Type d’installation électrique</th><th scope="colgroup" colspan="3">Puissance du chargeur embarqué dans le véhicule</th></tr>
+<tr><th scope="col">7,4kW</th><th scope="col">11kW</th><th scope="col">22kW</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">7,4kW (32A sur 1 phase)</th><td>Monophasé (possible en triphasé)</td><td class="hl">7,4kW</td><td class="hl">7,4kW (*)</td><td class="hl">7,4kW</td></tr>
+<tr><th scope="row">11kW (16A sur 3 phases)</th><td>Triphasé</td><td class="hl">3,6kW</td><td class="hl">11kW</td><td class="hl">11kW</td></tr>
+<tr><th scope="row">22kW (32A sur 3 phases)</th><td>Triphasé</td><td class="hl">7,4kW</td><td class="hl">11kW</td><td class="hl">22kW</td></tr>
+</tbody>
+</table>
+</div>
 <p>* : à condition que le chargeur embarqué dispose de la compatibilité de recharge monophasée à 32A</p>
 </section>
 
 <section id="ztFN9D">
 <p class="accent"><strong>c. Répartition du parc de véhicules en 7,4 / 11 / 22kW </strong></p>
 <p>Les choix des constructeurs de véhicules électriques ont varié dans le temps concernant la puissance des chargeurs embarqués qu’ils intégraient dans leurs modèles de véhicules. Les chiffres du parc roulant sont ainsi assez différents des chiffres des modèles que vous pouvez trouver sur le marché aujourd’hui en 2026. Le tableau suivant en dresse la situation :</p>
-<img src="/images/capture-d-ecran-2026-11-24-152353.webp" alt="" width="1280" height="410" loading="lazy" decoding="async" />
+<div class="table-wrap">
+<table>
+<caption class="visually-hidden">Répartition du parc par puissance de chargeur embarqué en 2026</caption>
+<thead>
+<tr><th scope="col">Puissance du chargeur embarqué</th><th scope="col">Part du parc roulant en 2026</th><th scope="col">Part des modèles neufs disponibles à l’achat, pondérés aux volumes de vente en 2026</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">&lt; 7,4kW</th><td>7%</td><td>8%</td></tr>
+<tr><th scope="row">7,4kW</th><td>25%</td><td>19%</td></tr>
+<tr><th scope="row">11kW</th><td>51%</td><td>66%</td></tr>
+<tr><th scope="row">22kW</th><td>17%</td><td>7%</td></tr>
+</tbody>
+</table>
+</div>
 </section>
 
 <section id="zlIkHJ">
