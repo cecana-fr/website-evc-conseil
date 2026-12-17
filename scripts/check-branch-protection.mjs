@@ -4,7 +4,7 @@
 import { execFileSync } from 'node:child_process';
 
 const repo = process.env.GITHUB_REPOSITORY ?? 'cecana-fr/website-evc-conseil';
-const requiredChecks = ['Types, lint, build, HTML, dependencies', 'Playwright and axe', 'Workflows and secrets'];
+const requiredChecks = ['Quality gate'];
 
 let protection;
 try {

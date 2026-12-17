@@ -1,4 +1,4 @@
-name: CI
+name: CI and deploy
 
 on:
   pull_request:
@@ -10,7 +10,8 @@ permissions: {}
 
 concurrency:
   group: ci-${{ github.ref }}
-  cancel-in-progress: true
+  # Never interrupt a run on main: it may be deploying.
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   quality:
@@ -26,6 +27,8 @@ jobs:
         with:
           version: 2026.11.10
           install_args: node npm
+          # No cache when building the site that will be published (cache poisoning).
+          cache: ${{ github.ref != 'refs/heads/main' }}
       - name: Install dependencies
         run: npm ci
       - name: Type check
@@ -38,6 +41,12 @@ jobs:
         run: npm test
       - name: Known vulnerabilities (high and critical)
         run: npm run audit
+      # The site that passed the checks above is the one that gets published.
+      - name: Keep the built site for deployment
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        with:
+          path: dist
 
   e2e:
     name: Playwright and axe
@@ -88,3 +97,39 @@ jobs:
         run: zizmor --offline --min-severity low .github/workflows .github/dependabot.yml
       - name: No secrets in the history (gitleaks)
         run: gitleaks git --redact --no-banner .
+
+  # Single check to require on main: succeeds only if every check job succeeded.
+  quality-gate:
+    name: Quality gate
+    if: always()
+    needs: [quality, e2e, repository]
+    runs-on: ubuntu-latest
+    permissions: {}
+    steps:
+      - name: All checks passed
+        env:
+          RESULTS: ${{ join(needs.*.result, ' ') }}
+        run: |
+          echo "Results: $RESULTS"
+          for result in $RESULTS; do
+            if [ "$result" != success ]; then exit 1; fi
+          done
+
+  deploy:
+    name: Deploy to GitHub Pages
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: quality-gate
+    runs-on: ubuntu-latest
+    # Only this job may publish.
+    permissions:
+      pages: write
+      id-token: write
+    concurrency:
+      group: github-pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

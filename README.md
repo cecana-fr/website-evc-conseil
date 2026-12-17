@@ -35,14 +35,14 @@ Le formulaire poste vers l’endpoint défini dans `src/content/site.ts`. Avec J
 
 Réglages à faire dans le tableau de bord OSForms avant la mise en ligne :
 
-| Réglage         | Valeur                                                      |
-| --------------- | ----------------------------------------------------------- |
-| Endpoint        | remplacer `EVC_CONSEIL_FORM_ID` dans `src/content/site.ts`  |
-| Redirect URL    | `https://evc-conseil.fr/contact/merci/`                     |
-| Allowed origins | `https://evc-conseil.fr`                                    |
-| Honeypot field  | `_gotcha` (doit correspondre à `osforms.honeypot`)          |
-| Rate limit      | limite par IP, par exemple 5 envois par heure               |
-| Notifications   | clé Resend et adresse de réception `contact@evc-conseil.fr` |
+| Réglage         | Valeur                                                              |
+| --------------- | ------------------------------------------------------------------- |
+| Endpoint        | `https://osforms.com/api/v1/f/nbVrRio7XBu1` (`src/content/site.ts`) |
+| Redirect URL    | `https://evc-conseil.fr/contact/merci/`                             |
+| Allowed origins | `https://evc-conseil.fr`                                            |
+| Honeypot field  | `_gotcha` (doit correspondre à `osforms.honeypot`)                  |
+| Rate limit      | limite par IP, par exemple 5 envois par heure                       |
+| Notifications   | clé Resend et adresse de réception `contact@evc-conseil.fr`         |
 
 Recette après réglage :
 

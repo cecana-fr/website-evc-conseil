@@ -29,14 +29,14 @@ npm run validate   # check, lint, build, test, test:e2e
 npm run audit      # vulnérabilités hautes et critiques
 ```
 
-| Commande                                         | Contrôle                                                                                     |
-| ------------------------------------------------ | -------------------------------------------------------------------------------------------- |
-| `npm run check`                                  | Types (`astro check`, preset TypeScript strict)                                              |
-| `npm run lint`                                   | ESLint (astro, typescript-eslint, jsx-a11y) et Prettier                                      |
-| `npm run build`                                  | Génération de `dist/`                                                                        |
-| `npm test`                                       | Liens, ressources, ancres, sitemap, anciennes URL, validité HTML (`html-validate`)           |
-| `npm run test:e2e`                               | Playwright et axe-core : navigation, articles, ancres, formulaire, accessibilité WCAG 2.1 AA |
-| `actionlint`, `zizmor .github`, `gitleaks git .` | Workflows et absence de secrets (outils installés par `mise install`)                        |
+| Commande                                         | Contrôle                                                                                                                   |
+| ------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------- |
+| `npm run check`                                  | Types (`astro check`, preset TypeScript strict)                                                                            |
+| `npm run lint`                                   | ESLint (astro, typescript-eslint, jsx-a11y) et Prettier                                                                    |
+| `npm run build`                                  | Génération de `dist/`                                                                                                      |
+| `npm test`                                       | Liens, ressources, ancres, sitemap, anciennes URL, validité HTML (`html-validate`)                                         |
+| `npm run test:e2e`                               | Playwright et axe-core : navigation, articles, ancres, formulaire, accessibilité WCAG 2.2 AA (axe, clavier, focus, reflow) |
+| `actionlint`, `zizmor .github`, `gitleaks git .` | Workflows et absence de secrets (outils installés par `mise install`)                                                      |
 
 `npm run format` corrige la mise en forme.
 
@@ -48,8 +48,8 @@ npm run audit      # vulnérabilités hautes et critiques
 - Articles en Markdown natif (voir `README.md`). Seuls les tableaux restent en HTML.
 - Données partagées (e-mail, LinkedIn, navigation, OSForms) dans `src/content/site.ts`.
 - Ne jamais renommer un article ni supprimer une ancre listée dans `tests/legacy-urls.json` : ce sont des URL publiques.
-- Accessibilité : contraste AA, textes alternatifs, cibles clavier ; axe ne doit remonter aucune violation.
+- Accessibilité : objectif **WCAG 2.2 AA**. axe ne doit remonter aucune violation (règles 2.0, 2.1 et 2.2 A/AA) ; les tests clavier, focus et reflow à 320 px doivent passer ; les vérifications manuelles de `CONTRIBUTING.md` sont faites pour tout changement d’interface.
 
 ## Commits et pull requests
 
-Voir `CONTRIBUTING.md`. Mettre à jour `CHANGELOG.md` pour tout changement visible.
+Messages au format Conventional Commits, en français (voir `CONTRIBUTING.md`). Mettre à jour `CHANGELOG.md` pour tout changement visible. Les dérogations aux exigences de la plateforme sont listées dans `DEROGATIONS.md`.

@@ -20,4 +20,7 @@ Le site est statique (GitHub Pages) : pas de serveur applicatif, pas de base de 
 - Actions GitHub épinglées par SHA, permissions minimales par job, workflows audités par `actionlint` et `zizmor`.
 - `npm audit` bloque les vulnérabilités hautes et critiques ; Dependabot propose les mises à jour avec un délai de 7 jours.
 - Formulaire : honeypot, limitation de débit et origines autorisées configurées côté OSForms.
+- Déploiement uniquement depuis la CI, après le Quality gate.
 - Aucun script tiers ni traceur sur le site.
+
+Les contrôles volontairement absents (SAST applicatif, protection de branche) sont justifiés dans `DEROGATIONS.md`.

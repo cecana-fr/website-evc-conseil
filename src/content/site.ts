@@ -5,9 +5,8 @@ export const contact = {
 
 // OSForms endpoint receiving the contact form. The honeypot name must match
 // the "Honeypot Field Name" setting of the form in the OSForms dashboard.
-// TODO: replace with the EVC Conseil form endpoint once it is created.
 export const osforms = {
-  endpoint: 'https://osforms.com/api/v1/f/EVC_CONSEIL_FORM_ID',
+  endpoint: 'https://osforms.com/api/v1/f/nbVrRio7XBu1',
   honeypot: '_gotcha',
 };
 

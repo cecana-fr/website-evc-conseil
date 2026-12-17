@@ -458,6 +458,6 @@ address {
   margin-top: 2rem;
 }
 .process-image {
-  max-width: 46rem;
+  max-width: min(100%, 46rem);
   margin-inline: auto;
 }
