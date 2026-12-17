@@ -18,7 +18,7 @@ La CI (`.github/workflows/ci.yml`) exécute `check`, `build` et `test` sur chaqu
 ## Contenu
 
 - Pages : `src/pages/`. Données partagées (e-mail, LinkedIn, OSForms, navigation) : `src/content/site.ts`.
-- Articles : `src/content/articles/*.md`, en Markdown. Le nom du fichier est l’URL de l’article, à ne pas renommer (référencement). Le front matter est validé par `src/content.config.ts` : `cover` (image dans `src/assets/images/`), `coverAlt`, `legacyAnchors` (ancres de l’ancien site).
+- Articles : `src/content/articles/*.md`, en Markdown. Le nom du fichier est l’URL de l’article, à ne pas renommer (référencement). Le front matter est validé par `src/content.config.ts` : `cover` (image dans `src/assets/images/`) et `coverAlt`. Les ancres de l’ancien site (`r-1`, `r-1-1`…) sont des `<span id>` placés au début du titre ou du paragraphe visé ; `npm test` vérifie le texte sur lequel chacune tombe.
   - Sous-titre `##`, sous-partie `###`, encadré vert `>`, légende `***texte***`.
   - Image : `![texte alternatif](../../assets/images/articles/fichier.webp)`. Plusieurs images dans le même paragraphe (une par ligne) forment une galerie sur une ligne, légendée par le paragraphe suivant.
   - Seuls les tableaux restent en HTML (légende accessible, cellules fusionnées, mise en évidence `class="hl"`).

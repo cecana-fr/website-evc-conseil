@@ -12,8 +12,6 @@ const articles = defineCollection({
     cover: image(),
     coverAlt: z.string(),
     chapter: z.number().optional(),
-    // Anchors of the former Hostinger page, kept so that old links still land on the article.
-    legacyAnchors: z.array(z.string()).default([]),
   }),
 });
 

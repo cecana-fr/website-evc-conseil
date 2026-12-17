@@ -5,10 +5,9 @@ pubDate: 2026-11-23
 author: Franck MARTIN
 cover: ../../assets/images/aide-installation-entreprise-bq9fl82i.webp
 coverAlt: "Bornes de recharge AC alignées sur un parking d’entreprise"
-legacyAnchors: [r-5]
 ---
 
-Trois thématiques sont à distinguer :
+<span id="r-5"></span>Trois thématiques sont à distinguer :
 
 1\. La puissance réelle à l’usage, et donc la vitesse de charge
 

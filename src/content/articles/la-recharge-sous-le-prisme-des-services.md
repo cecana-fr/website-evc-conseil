@@ -6,10 +6,9 @@ author: Franck MARTIN
 cover: ../../assets/images/acteurs-nb.webp
 coverAlt: "Schéma des acteurs de la recharge : CPO, MSP, plateforme d’itinérance, gestionnaires de réseau et fournisseur d’énergie"
 chapter: 3
-legacyAnchors: [r-3, r-1-3]
 ---
 
-## Préambule
+## <span id="r-3"></span>Préambule
 
 Cette analyse se déploie en 4 articles complémentaires. A l'issue de la lecture des 4 volets, vous aurez les clés pour mieux comprendre le marché complexe de la recharge des véhicules électriques.
 
@@ -22,7 +21,7 @@ Ces articles feront référence aux véhicules légers non-utilitaires : la voit
 
 > **Si vous souhaitez échanger sur cet article, je vous invite à vous servir du formulaire de contact (onglet "Contact") ou envoyer directement un mail à contact@evc-conseil.fr**
 
-## 3. Les services
+## <span id="r-1-3"></span>3. Les services
 
 ### a. Le CPO : Charge Point Operator
 

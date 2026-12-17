@@ -6,10 +6,9 @@ author: Franck MARTIN
 cover: ../../assets/images/compteur-et-tableau-3-nb.webp
 coverAlt: "Technicien intervenant sur un compteur et un tableau électrique"
 chapter: 1
-legacyAnchors: [r-1, r-1-1]
 ---
 
-## Préambule
+## <span id="r-1"></span>Préambule
 
 Cette analyse se déploie en 4 articles complémentaires. A l'issue de la lecture des 4 volets, vous aurez les clés pour mieux appréhender le marché complexe de la recharge des véhicules électriques.
 
@@ -25,7 +24,7 @@ Ces articles feront référence aux véhicules légers non-utilitaires : la voit
 
 > **Si vous souhaitez échanger sur cet article, je vous invite à vous servir du formulaire de contact (onglet "Contact") ou envoyer directement un mail à contact@evc-conseil.fr**
 
-## 1. La recharge sous le prisme de l'énergie
+## <span id="r-1-1"></span>1. La recharge sous le prisme de l'énergie
 
 L'électricité est un élément familier de notre quotidien : tous les foyers, les entreprises, les bâtiments publics en sont équipés.
 

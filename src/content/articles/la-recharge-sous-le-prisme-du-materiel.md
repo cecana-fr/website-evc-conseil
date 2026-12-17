@@ -6,10 +6,9 @@ author: Franck MARTIN
 cover: ../../assets/images/une-voiture-electrique.webp
 coverAlt: "Photographie d’époque : une voiture électrique branchée à une borne de recharge au début du XXe siècle"
 chapter: 4
-legacyAnchors: [r-4, r-1-4]
 ---
 
-## Préambule
+## <span id="r-4"></span>Préambule
 
 Cette analyse se déploie en 4 articles complémentaires. A l'issue de la lecture des 4 volets, vous aurez les clés pour mieux comprendre le marché complexe de la recharge des véhicules électriques.
 
@@ -22,7 +21,7 @@ Ces articles feront référence aux véhicules légers non-utilitaires : la voit
 
 > **Si vous souhaitez échanger sur cet article, je vous invite à vous servir du formulaire de contact (onglet "Contact") ou envoyer directement un mail à contact@evc-conseil.fr**
 
-## 4. Le matériel : les bornes
+## <span id="r-1-4"></span>4. Le matériel : les bornes
 
 On a beaucoup tourné autour : la borne de charge. Dernier chapitre sur les fondamentaux de la recharge.
 

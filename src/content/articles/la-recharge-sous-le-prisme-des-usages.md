@@ -6,10 +6,9 @@ author: Franck MARTIN
 cover: ../../assets/images/ax-edf.webp
 coverAlt: "Photographie d’archive : recharge d’une voiture électrique à une borne en voirie"
 chapter: 2
-legacyAnchors: [r-2, r-1-2]
 ---
 
-## Préambule
+## <span id="r-2"></span>Préambule
 
 Cette analyse se déploie en 4 articles complémentaires. A l'issue de la lecture des 4 volets, vous aurez les clés pour mieux comprendre le marché complexe de la recharge des véhicules électriques.
 
@@ -25,7 +24,7 @@ Ces articles feront référence aux véhicules légers non-utilitaires : la voit
 
 > **Si vous souhaitez échanger sur cet article, je vous invite à vous servir du formulaire de contact (onglet "Contact") ou envoyer directement un mail à contact@evc-conseil.fr**
 
-## 2. La recharge sous le prisme des usages et des segments de marché
+## <span id="r-1-2"></span>2. La recharge sous le prisme des usages et des segments de marché
 
 Vous le savez surement : la batterie est une pièce technique chère, car elle est faite aujourd’hui d’une quantité importante de matériaux rares, que nous n’avions pas l’habitude de consommer en si grande quantité. De plus, pour un véhicule électrique, elle est lourde et encombrante. En conséquence : les constructeurs limitent la capacité des batteries, et ainsi l’autonomie en kilomètres que nous procure les véhicules électriques actuels reste plus faible qu’avec un réservoir plein d’essence.
 

@@ -28,15 +28,31 @@ function resolve(path) {
   return candidates.find((file) => existsSync(file) && statSync(file).isFile());
 }
 
-function checkUrl(url, from) {
-  if (url.startsWith(site)) url = url.slice(site.length) || '/';
-  if (!url.startsWith('/') && !url.startsWith('#')) return; // external, mailto:, tel:
-  const [path, anchor] = url.split('#');
-  const target = path === '' ? join(dist, from) : resolve(path);
-  if (!target) return errors.push(`${from}: missing target ${url}`);
-  if (anchor && target.endsWith('.html') && !idsOf(target).has(decodeURIComponent(anchor))) {
-    errors.push(`${from}: missing anchor #${anchor} on ${path || from}`);
+// Resolves every URL against the page it appears on, so that relative links
+// (e.g. written in Markdown) are checked too. Other origins, mailto: and tel: are skipped.
+function checkUrl(raw, from) {
+  let url;
+  try {
+    url = new URL(raw, site + from);
+  } catch {
+    return errors.push(`${from}: invalid URL ${raw}`);
   }
+  if (url.origin !== site) return;
+  const target = resolve(url.pathname);
+  if (!target) return errors.push(`${from}: missing target ${raw}`);
+  const anchor = decodeURIComponent(url.hash.slice(1));
+  if (anchor && target.endsWith('.html') && !idsOf(target).has(anchor)) {
+    errors.push(`${from}: missing anchor #${anchor} on ${url.pathname}`);
+  }
+}
+
+// Visible text that follows the element carrying this id, whitespace collapsed.
+function textAfterId(file, id) {
+  const html = read(file);
+  const start = html.indexOf(`id="${id}"`);
+  if (start < 0) return undefined;
+  const rest = html.slice(html.indexOf('>', start) + 1).replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, '');
+  return rest.replace(/<[^>]+>/g, ' ').replace(/&#39;/g, "'").replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
 }
 
 for (const file of htmlFiles) {
@@ -87,7 +103,12 @@ for (const { path, anchors = [], redirect } of legacy.urls) {
       if (refresh?.[1] !== redirect) errors.push(`legacy URL ${variant} should redirect to ${redirect}, found ${refresh?.[1] ?? 'no redirect'}`);
     }
     for (const anchor of anchors) {
-      if (!idsOf(file).has(anchor)) errors.push(`legacy URL ${variant}#${anchor}: anchor missing`);
+      // An anchor is either an id, or { id, next }: the text that must follow it on the page.
+      const { id, next } = typeof anchor === 'string' ? { id: anchor } : anchor;
+      if (!idsOf(file).has(id)) errors.push(`legacy URL ${variant}#${id}: anchor missing`);
+      else if (next && !textAfterId(file, id).startsWith(next)) {
+        errors.push(`legacy URL ${variant}#${id}: should land on "${next}", lands on "${textAfterId(file, id).slice(0, 60)}"`);
+      }
     }
   }
 }

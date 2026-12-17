@@ -11,7 +11,7 @@ export async function getStaticPaths() {
 
 const { article } = Astro.props;
 const { Content } = await render(article);
-const { title, description, pubDate, author, cover, coverAlt, legacyAnchors } = article.data;
+const { title, description, pubDate, author, cover, coverAlt } = article.data;
 ---
 
 <SiteLayout title={`${title} | EVC Conseil`} description={description} image={cover.src} imageAlt={coverAlt}>
@@ -22,7 +22,6 @@ const { title, description, pubDate, author, cover, coverAlt, legacyAnchors } = 
       <p class="meta">{author}</p>
       <p class="meta"><time datetime={pubDate.toISOString().slice(0, 10)}>{formatDate(pubDate)}</time></p>
     </header>
-    {legacyAnchors.map((id) => <span id={id}></span>)}
     <div class="article-body"><Content /></div>
   </article>
   <div class="wrap back-top">
