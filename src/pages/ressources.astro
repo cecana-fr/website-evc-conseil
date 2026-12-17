@@ -1,0 +1,26 @@
+---
+import { getCollection } from 'astro:content';
+import { formatDate } from '../content/site';
+import SiteLayout from '../layouts/SiteLayout.astro';
+
+const articles = (await getCollection('articles')).sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+---
+
+<SiteLayout title="Ressources | EVC Conseil" description="Articles pour comprendre le marché de la recharge des véhicules électriques.">
+  <div class="wrap">
+    <div class="page-title"><h1>Ressources</h1></div>
+    <ul class="cards section" role="list" style="list-style: none; padding-left: 0">
+      {articles.map(({ id, data }) => (
+        <li class="card">
+          <a href={`/${id}/`}>
+            <img src={data.cover} alt="" loading="lazy" decoding="async" />
+            <h2>{data.title}</h2>
+            <p>{data.description}</p>
+            <p class="meta">{data.chapter ? 'Auteur : ' : ''}{data.author}</p>
+            <p class="meta"><time datetime={data.pubDate.toISOString().slice(0, 10)}>{formatDate(data.pubDate)}</time></p>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </div>
+</SiteLayout>

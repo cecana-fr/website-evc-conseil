@@ -1,0 +1,20 @@
+---
+import { contact } from '../content/site';
+import SiteLayout from '../layouts/SiteLayout.astro';
+---
+
+<SiteLayout title="Mentions légales | EVC Conseil" description="Informations sur l’éditeur et l’hébergeur du site EVC Conseil.">
+  <article class="wrap legal-page">
+    <h1>Mentions légales</h1>
+    <h2>Éditeur du site</h2>
+    <p>EVC Conseil est une marque de CECANA, société par actions simplifiée immatriculée au RCS de Caen sous le numéro SIREN 931&nbsp;772&nbsp;289.</p>
+    <address>3 route de Bellefontaine<br />14400 Condé-sur-Seulles, France</address>
+    <p><a href={`mailto:${contact.email}`}>{contact.email}</a></p>
+    <h2>Hébergement</h2>
+    <p>GitHub Pages, GitHub, Inc.<br />88 Colin P. Kelly Jr. Street<br />San Francisco, CA 94107, États-Unis</p>
+    <p><a href="https://support.github.com/">Contacter GitHub</a></p>
+    <h2>Formulaire de contact</h2>
+    <p>Les demandes envoyées depuis le formulaire de contact sont reçues par le service <a href="https://osforms.com">OSForms</a>. Les notifications e-mail sont envoyées par Resend, Plus Five Five, Inc.<br />2261 Market Street #5039<br />San Francisco, CA 94114, États-Unis</p>
+    <p>Voir la page <a href="/confidentialite/">Confidentialité</a> pour l’utilisation de vos données.</p>
+  </article>
+</SiteLayout>

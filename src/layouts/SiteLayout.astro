@@ -1,0 +1,91 @@
+---
+import Icon from '../components/Icon.astro';
+import { contact, navigation } from '../content/site';
+import '../styles/site.css';
+
+interface Props {
+  title: string;
+  description: string;
+  image?: string;
+  noindex?: boolean;
+}
+
+const { title, description, image = '/images/background-pistache1-from-ppt.webp', noindex = false } = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const socialImage = new URL(image, Astro.site);
+const current = (href: string) => (href === '/' ? Astro.url.pathname === '/' : Astro.url.pathname.startsWith(href)) ? 'page' : undefined;
+---
+
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#235b3b" />
+    <title>{title}</title>
+    {noindex && <meta name="robots" content="noindex" />}
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:site_name" content="EVC Conseil" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={socialImage} />
+    <meta name="twitter:card" content="summary_large_image" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Aller au contenu</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="/" aria-label="EVC Conseil — Accueil">
+          <img src="/images/logo-evc-conseil.webp" width="574" height="76" alt="" />
+        </a>
+        <nav class="desktop-nav" aria-label="Navigation principale">
+          {navigation.map(({ label, href }) => <a href={href} aria-current={current(href)}>{label}</a>)}
+        </nav>
+        <details class="mobile-nav">
+          <summary><Icon name="menu" /><span class="visually-hidden">Menu</span></summary>
+          <nav aria-label="Navigation principale">
+            {navigation.map(({ label, href }) => <a href={href} aria-current={current(href)}>{label}</a>)}
+          </nav>
+        </details>
+      </div>
+    </header>
+
+    <main id="main" tabindex="-1"><slot /></main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <div>
+          <p class="footer-title"><a href="/mentions-legales/">Mentions légales</a></p>
+          <p>EVC Conseil, une marque de CECANA</p>
+          <p>CECANA SAS</p>
+          <p>SIREN : 931 772 289 R.C.S. Caen - France</p>
+          <p><a href="/confidentialite/">Confidentialité</a></p>
+        </div>
+        <div>
+          <p class="footer-title"><a href="/contact/">Contact</a></p>
+          <p><a href={`mailto:${contact.email}`}>{contact.email}</a></p>
+          <p><a class="social" href={contact.linkedin} rel="noopener"><Icon name="linkedin" /><span class="visually-hidden">LinkedIn de Franck Martin</span></a></p>
+        </div>
+        <div>
+          <p class="footer-title">Membre de</p>
+          <a href="https://www.normandie-energies.com/" rel="noopener">
+            <img src="/images/normandie-energies-logo-blanc.webp" width="345" height="44" alt="Normandie Énergies" class="partner-logo" loading="lazy" />
+          </a>
+          <p>La filière de l’efficacité et du mix énergétique normand</p>
+        </div>
+        <p class="copyright">© {new Date().getFullYear()}. Tous droits réservés.</p>
+      </div>
+    </footer>
+    <script>
+      const menu = document.querySelector<HTMLDetailsElement>('.mobile-nav');
+      menu?.addEventListener('click', (event) => {
+        if (event.target instanceof Element && event.target.closest('a')) menu.open = false;
+      });
+    </script>
+  </body>
+</html>
