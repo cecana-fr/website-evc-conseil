@@ -1,0 +1,170 @@
+---
+import { Image } from 'astro:assets';
+import backgroundPistache1FromPptImg from '../assets/images/background-pistache1-from-ppt.webp';
+import choisirEvcconseilFondBlancImg from '../assets/images/choisir-evcconseil-fond-blanc-2.webp';
+import franckMartinImg from '../assets/images/franck-martin.webp';
+import brandBand1 from '../assets/images/logo-27-acteurs-bandeau1sur4.webp';
+import brandBand2 from '../assets/images/logo-27-acteurs-bandeau2sur4.webp';
+import brandBand3 from '../assets/images/logo-27-acteurs-bandeau3sur4.webp';
+import brandBand4 from '../assets/images/logo-27-acteurs-bandeau4sur4.webp';
+import marketPuzzle from '../assets/images/positions-business-morcelees.svg';
+import ButtonRow from '../components/ButtonRow.astro';
+import SiteLayout from '../layouts/SiteLayout.astro';
+
+const cta = [
+  { label: 'Services', href: '/services/' },
+  { label: 'Contact', href: '/contact/' },
+];
+const brandBands = [brandBand1, brandBand2, brandBand3, brandBand4];
+---
+
+<SiteLayout
+  title="Expert IRVE indépendant | EVC Conseil"
+  description="EVC Conseil, votre expert en infrastructures de recharge pour véhicules électriques, indépendant des solutions et services du marché."
+>
+  <section class="hero" aria-labelledby="home-title">
+    <Image
+      class="hero-bg"
+      src={backgroundPistache1FromPptImg}
+      widths={[640, 1024, 1600]}
+      sizes="100vw"
+      alt=""
+      loading="eager"
+      fetchpriority="high"
+    />
+    <div class="wrap hero-content">
+      <h1 id="home-title">
+        <span class="accent-hero">Sécurisez</span> vos décisions dans la mobilité électrique
+      </h1>
+      <p class="box box-green">
+        Expertise indépendante
+        <br />
+        des infrastructures de recharge
+      </p>
+    </div>
+  </section>
+
+  <section class="section maturity" aria-labelledby="maturity-title">
+    <div class="wrap">
+      <h2 id="maturity-title">
+        Les bornes de charge... <span class="accent">en quête de maturité</span>
+      </h2>
+      <div class="two-cols">
+        <div>
+          <p class="box box-sage">Les bornes de charge déployées en 2025 n’existaient pas en 2022</p>
+          <div class="callout">
+            <p>...</p>
+            <p>Celles qui seront déployées en 2028 n’existent pas aujourd’hui</p>
+            <p>Des technologies et un contexte réglementaire encore en effervescence</p>
+          </div>
+        </div>
+        <div>
+          <p class="box box-sage">+ 160 marques existent en Europe, de qualité inégale</p>
+          <div class="callout">
+            <p>Conséquences :</p>
+            <p>Un taux de disponibilité des bornes ouvertes au public médiocre : 93% fin 2024*</p>
+            <p>Une consolidation importante des acteurs du marché</p>
+            <p class="source">* source : AVERE France janvier 2025</p>
+          </div>
+        </div>
+      </div>
+      <p class="brands-title">Echantillon de marques sur le marché européen :</p>
+      <div class="brand-logos">
+        {brandBands.map((band) => (
+          <Image src={band} widths={[300, 600]} sizes="(max-width: 48rem) 45vw, 18rem" alt="" />
+        ))}
+      </div>
+      <p class="visually-hidden">
+        Logos de fabricants de bornes de charge, dont Siemens, ABB, Hager, Schneider Electric, Alfen, Alpitronic, Autel,
+        Chargepoly, Wallbox et EVBox.
+      </p>
+      <ButtonRow links={cta} />
+    </div>
+  </section>
+
+  <section class="section section-sage" aria-labelledby="market-title">
+    <div class="wrap">
+      <h2 id="market-title">
+        Les infrastructures de recharge : <span class="accent">un marché complexe</span>
+      </h2>
+      <div class="market">
+        <Image src={marketPuzzle} width={320} height={320} alt="Puzzle : des positions business morcelées" />
+        <div class="market-points">
+          <p class="box box-green">
+            Beaucoup de métiers sont impliqués dans la mise en œuvre d'IRVE, dont certains sont totalement nouveaux.
+          </p>
+          <p class="callout">Les offres sont souvent difficiles à comparer</p>
+          <p class="box box-green">
+            Certains acteurs sont des historiques connus (du BTP, de l'énergie...) et d'autres - souvent positionnés sur
+            une niche technique avec une certaine efficacité - le sont moins.
+          </p>
+          <p class="callout">
+            Les propositions sont parfois plus articulées autour des capacités métier historiques des acteurs que sur
+            vos réels besoins.
+          </p>
+        </div>
+      </div>
+      <div class="market-conclusion">
+        <p>EVC Conseil</p>
+        <p>vous aide à sélectionner les acteurs légitimes sur chaque métier</p>
+        <p>et s'assure que vos besoins sont vraiment couverts.</p>
+      </div>
+      <ButtonRow links={cta} />
+    </div>
+  </section>
+
+  <Image
+    class="band"
+    src={choisirEvcconseilFondBlancImg}
+    widths={[640, 1024, 1600]}
+    sizes="100vw"
+    alt=""
+    loading="lazy"
+  />
+
+  <section class="section" aria-labelledby="expert-title">
+    <div class="wrap">
+      <h2 id="expert-title">Un expert indépendant à votre service</h2>
+      <div class="expert">
+        <Image
+          class="portrait"
+          src={franckMartinImg}
+          widths={[352, 704]}
+          sizes="(max-width: 48rem) 90vw, 22rem"
+          alt="Franck Martin, fondateur d’EVC Conseil"
+          loading="lazy"
+        />
+        <div class="expert-text">
+          <p class="box box-sage">Ingénieur - Background automobile et énergie</p>
+          <div class="box box-sage">
+            <h3>
+              4 ans au service de TotalEnergies pour le développement des solutions IRVE en tant qu'expert des bornes de
+              charge :
+            </h3>
+            <ul>
+              <li>
+                Sur tous les business : stations de charge rapide (stations-service TotalEnergies), charge en parking
+                B2B, en voirie, stations truck, charge à la maison
+              </li>
+              <li>Conception des bornes AC</li>
+              <li>Sourcing et qualification technique des bornes DC</li>
+              <li>Pour le marché européen</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <ButtonRow links={cta} />
+    </div>
+  </section>
+
+  <section class="section section-sage resources-cta" aria-labelledby="resources-title">
+    <div class="wrap">
+      <h2 id="resources-title">Centre de ressources</h2>
+      <div class="box box-green">
+        <p>Envie de comprendre le marché de la recharge ?</p>
+        <p>Vous trouverez ici des articles vous donnant les clés</p>
+      </div>
+      <ButtonRow links={[{ label: 'Ressources', href: '/ressources/' }]} />
+    </div>
+  </section>
+</SiteLayout>

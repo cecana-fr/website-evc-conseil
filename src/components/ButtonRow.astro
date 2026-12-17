@@ -1,0 +1,18 @@
+---
+interface Link {
+  label: string;
+  href: string;
+}
+interface Props {
+  links: Link[];
+}
+const { links } = Astro.props;
+---
+
+<div class="pill-row">
+  {links.map(({ label, href }) => (
+    <a class="pill" href={href}>
+      {label}
+    </a>
+  ))}
+</div>

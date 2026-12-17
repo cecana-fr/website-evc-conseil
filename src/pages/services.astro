@@ -1,0 +1,281 @@
+---
+import { Image } from 'astro:assets';
+import dureeImg from '../assets/images/duree.webp';
+import formationImg from '../assets/images/formation.webp';
+import imageProcessusExpertiseIrveImg from '../assets/images/image-processus-expertise-irve.webp';
+import irveAcB2bImg from '../assets/images/irve-ac-b2b.webp';
+import kempowerChargingSolutionsLogisticsImg from '../assets/images/kempower-charging-solutions-logistics-2-1920x1080.webp';
+import labImg from '../assets/images/lab.webp';
+import thematiquesImg from '../assets/images/thematiques.webp';
+import ButtonRow from '../components/ButtonRow.astro';
+import SiteLayout from '../layouts/SiteLayout.astro';
+
+const steps = [
+  {
+    name: 'Cadrage',
+    items: [
+      "Recensement des besoins d'usage",
+      'Traduction en exigences techniques',
+      'Définition des architectures compatibles',
+      'Arbitrage pour une architecture cible',
+    ],
+  },
+  {
+    name: 'Développement',
+    items: ['Rédaction des cahiers des charges', 'Accompagnement dans la consultation et le choix des partenaires'],
+  },
+  { name: 'Exécution', items: ['Accompagnement dans la réalisation des travaux', 'Recette produits et services'] },
+  {
+    name: 'Exploitation',
+    items: [
+      "Etude d'évolution de l'infrastructure / de son environnement (production d'énergie, agrandissement, etc)",
+      'Soutien à la résolution de problèmes',
+    ],
+  },
+];
+const back = (id: string) => [
+  { label: 'Retour en haut', href: `#${id}` },
+  { label: 'Contact', href: '/contact/' },
+];
+---
+
+<SiteLayout
+  title="Expert IRVE indépendant - Services | EVC Conseil"
+  description="EVC Conseil, votre expert en infrastructures de recharge pour véhicules électriques, indépendant des solutions et services du marché."
+>
+  <nav id="en-tete" class="services-nav" aria-label="Services">
+    <div class="wrap pill-row">
+      <a class="pill pill-light" href="#expertise">
+        Vous avez un projet d'infrastructure de recharge pour votre site
+      </a>
+      <a class="pill pill-light" href="#consulting">
+        Vous développez des solutions et services pour la mobilité électrique
+      </a>
+      <a class="pill pill-light" href="#formation">
+        Offre de formation
+      </a>
+    </div>
+  </nav>
+
+  <section id="expertise" class="section" aria-labelledby="expertise-title">
+    <div class="wrap">
+      <h1 id="expertise-title" class="service-title">
+        Vous avez un projet d'infrastructure de recharge pour votre site
+      </h1>
+      <div class="media-text">
+        <Image
+          src={irveAcB2bImg}
+          widths={[480, 800, 1200]}
+          sizes="(max-width: 48rem) 100vw, 45vw"
+          alt="Bornes de recharge AC sur un parking d’entreprise"
+          loading="lazy"
+        />
+        <div>
+          <p>
+            L'usage de votre future infrastructure de recharge va orienter votre projet vers des solutions et des
+            services adaptés à votre besoin spécifique.
+          </p>
+          <p>
+            Faire appel à un expert indépendant dès la phase amont vous permet de structurer le projet indépendamment
+            des orientations que favorisent les fournisseurs pour coller à leur offre.
+          </p>
+        </div>
+      </div>
+
+      <h2 class="step-title">1. Un process clair : EVC Conseil vous accompagne dans les 4 étapes de votre projet</h2>
+      <Image
+        src={imageProcessusExpertiseIrveImg}
+        widths={[480, 800, 1200, 1600]}
+        sizes="(max-width: 48rem) 100vw, 46rem"
+        alt="Les 4 étapes : cadrage, développement, exécution, exploitation"
+        loading="lazy"
+        class="process-image"
+      />
+      <div class="steps">
+        {steps.map(({ name, items }) => (
+          <div>
+            <h3>{name} :</h3>
+            <ul>
+              {items.map((item) => (
+                <li>{item}</li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </div>
+
+      <h2 class="step-title">2. Une couverture des besoins à 360°</h2>
+      <p>
+        <strong>25 thématiques couvertes dans le projet :</strong>
+      </p>
+      <div class="themes">
+        <div>
+          <div class="theme">
+            <p>
+              <strong>Usages :</strong>
+            </p>
+            <p>
+              accessibilité des parking (horaires, emplacements), profils d'usagers (employés, commerciaux, livreurs,
+              etc), types de véhicules, vitesse de charge, contrôle d'accès (badges, codes...), paiement, rétribution
+            </p>
+          </div>
+          <div class="theme light">
+            <p>
+              <strong>Contraintes techniques :</strong>
+            </p>
+            <p>
+              fréquentation, garantie de service énergétique, environnement, design, emplacement des zones techniques,
+              énergie, puissance, tendances long terme, connectivité, interface web et informatique, réglementaire
+            </p>
+          </div>
+        </div>
+        <Image
+          src={thematiquesImg}
+          widths={[480, 800, 1200]}
+          sizes="(max-width: 48rem) 100vw, 45vw"
+          alt="Les 25 thématiques couvertes, réparties par famille"
+          loading="lazy"
+        />
+        <div>
+          <div class="theme">
+            <p>
+              <strong>Opérationnelles :</strong>
+            </p>
+            <p>services d'exploitation</p>
+          </div>
+          <div class="theme light">
+            <p>
+              <strong>Economiques :</strong>
+            </p>
+            <p>modèles économiques, coût du projet</p>
+          </div>
+          <div class="theme">
+            <p>
+              <strong>Positionnements marché :</strong>
+            </p>
+            <p>
+              interface avec les partenaires existants (fournisseur d'énergie, électriciens), profilage des partenaires
+              potentiels, fractionnement du projet et des services
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <h2 class="step-title">3. Une installation qui s'inscrit dans la durée</h2>
+      <div class="media-text">
+        <Image
+          src={dureeImg}
+          widths={[480, 800, 1200]}
+          sizes="(max-width: 48rem) 100vw, 45vw"
+          alt="Croissance progressive du nombre de points de charge"
+          loading="lazy"
+        />
+        <div>
+          <p>
+            Compte tenu du cadre réglementaire actuel, le parc de véhicules légers sera 100% électrique à horizon 2050.
+            Il faut donc prévoir une adaptation progressive des IRVE* pour accompagner ce passage à l'échelle.
+          </p>
+          <p>
+            Afin d'éviter de tout repenser tous les 5 ou 10 ans, votre projet d'aujourd'hui doit être pensé avec cette
+            ligne de mire à 25 ans.
+          </p>
+          <p>
+            Avez vous imaginé ce que sera votre site lorsque tous les véhicules de vos collaborateurs seront tous
+            électriques ?
+          </p>
+          <p class="footnote">* IRVE : Infrastructure de Recharge pour Véhicules Electriques</p>
+        </div>
+      </div>
+      <ButtonRow links={back('en-tete')} />
+    </div>
+  </section>
+
+  <section id="consulting" class="section section-sage" aria-labelledby="consulting-title">
+    <div class="wrap">
+      <h2 id="consulting-title" class="service-title">
+        Vous développez des solutions et des services pour la mobilité électrique
+      </h2>
+      <p class="brand">
+        Que vous soyez fournisseur de hardware (bornes AC, DC, stockage), de software (EMS, plateformes de supervision),
+        CPO, installateur / mainteneur, bureau d’étude, EVC Conseil vous accompagne sur les aspects suivants :
+      </p>
+      <div class="media-text reverse">
+        <ul class="brand">
+          <li>Définition produit / station</li>
+          <li>Choix techniques, technologiques, ingénierie système, architecture, essais, validations</li>
+          <li>Cahier des charges, sourcing technique</li>
+          <li>Réponse à appel d’offre</li>
+          <li>Formation / on-boarding des équipes</li>
+          <li>Veille technologique, technique, réglementaire, produit</li>
+          <li>Tracking qualité, diagnostic / résolution de problèmes</li>
+        </ul>
+        <Image
+          src={labImg}
+          widths={[480, 800, 1200]}
+          sizes="(max-width: 48rem) 100vw, 45vw"
+          alt="Laboratoire d’essais de bornes de recharge"
+          loading="lazy"
+        />
+      </div>
+      <div class="media-text mt-2">
+        <Image
+          src={kempowerChargingSolutionsLogisticsImg}
+          widths={[480, 800, 1200]}
+          sizes="(max-width: 48rem) 100vw, 45vw"
+          alt="Station de recharge pour véhicules logistiques"
+          loading="lazy"
+        />
+        <div class="brand">
+          <p>
+            Pour les projets d’ampleur, EVC Conseil peut s'associer à la société P3 group pour mobiliser une force
+            d'ingénierie importante.
+          </p>
+          <p>
+            P3 group est une société d'ingénierie allemande, qui compte plus de 250 collaborateurs spécialisés dans la
+            mobilité électrique avec une connaissance pointue du marché, et un laboratoire dédié à ce domaine.
+          </p>
+          <p>Lien vers P3 group :</p>
+          <p>
+            <a href="https://www.p3-group.com/en/" rel="noopener">
+              https://www.p3-group.com/en/
+            </a>
+          </p>
+        </div>
+      </div>
+      <ButtonRow links={back('en-tete')} />
+    </div>
+  </section>
+
+  <section id="formation" class="section" aria-labelledby="formation-title">
+    <div class="wrap">
+      <h2 id="formation-title" class="service-title">
+        Offre de formation
+      </h2>
+      <p>EVC Conseil dispense une formation pour écoles, entreprises ou collectivités, d’1/2 à 1 journée :</p>
+      <ul>
+        <li>Pour l’on-boarding des nouveaux arrivants dans la mobilité électrique</li>
+        <li>Pour acquérir une culture technique et industrielle de ce marché</li>
+      </ul>
+      <div class="media-text reverse mt-1-5">
+        <div>
+          <p>
+            Cette formation dresse un panorama des enjeux de la recharge pour véhicules électriques et aborde l'histoire
+            du secteur, les technologies, les différents types de matériels et d'architectures techniques, le secteur
+            industriel. Il ne s’agit pas d’une formation diplômante ou dédiée à l’installation ou la maintenance de
+            matériel pour les électriciens.
+          </p>
+          <p>Public ciblé : ingénieurs (ou élèves), techniciens (ou élèves), cadres.</p>
+          <p>Elle est dispensée à l'IFP Energies Nouvelles de Rueil-Malmaison depuis 2023 en 3ème cycle ingénieur.</p>
+        </div>
+        <Image
+          src={formationImg}
+          widths={[480, 800, 1200]}
+          sizes="(max-width: 48rem) 100vw, 45vw"
+          alt="Session de formation en salle"
+          loading="lazy"
+        />
+      </div>
+      <ButtonRow links={back('en-tete')} />
+    </div>
+  </section>
+</SiteLayout>

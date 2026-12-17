@@ -1,0 +1,94 @@
+---
+import { Image } from 'astro:assets';
+import normandieEnergies from '../assets/images/normandie-energies-logo-blanc.webp';
+import { contact } from '../content/site';
+import Icon from './Icon.astro';
+---
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>
+      <p class="footer-title">
+        <a href="/mentions-legales/">Mentions légales</a>
+      </p>
+      <p>EVC Conseil, une marque de CECANA</p>
+      <p>CECANA SAS</p>
+      <p>SIREN : 931 772 289 R.C.S. Caen - France</p>
+      <p>
+        <a href="/confidentialite/">Confidentialité</a>
+      </p>
+    </div>
+    <div>
+      <p class="footer-title">
+        <a href="/contact/">Contact</a>
+      </p>
+      <p>
+        <a href={`mailto:${contact.email}`}>{contact.email}</a>
+      </p>
+      <p>
+        <a class="social" href={contact.linkedin} rel="noopener">
+          <Icon name="linkedin" />
+          <span class="visually-hidden">LinkedIn de Franck Martin</span>
+        </a>
+      </p>
+    </div>
+    <div>
+      <p class="footer-title">Membre de</p>
+      <a href="https://www.normandie-energies.com/" rel="noopener">
+        <Image
+          src={normandieEnergies}
+          widths={[176, 352]}
+          sizes="11rem"
+          alt="Normandie Énergies"
+          class="partner-logo"
+        />
+      </a>
+      <p>La filière de l’efficacité et du mix énergétique normand</p>
+    </div>
+    <p class="copyright">© {new Date().getFullYear()}. Tous droits réservés.</p>
+  </div>
+</footer>
+
+<style>
+  .site-footer {
+    background: var(--green);
+    color: #fff;
+    padding-block: 1.75rem 1.25rem;
+    font-size: 0.8rem;
+  }
+  a {
+    color: #fff;
+  }
+  .footer-inner {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr 1fr;
+    gap: 1.5rem 2rem;
+  }
+  p {
+    margin-bottom: 0.4rem;
+  }
+  .footer-title {
+    font-size: 1.2rem;
+    margin-bottom: 0.9rem;
+  }
+  .footer-title a {
+    text-decoration: none;
+  }
+  .partner-logo {
+    width: 11rem;
+    margin-bottom: 0.5rem;
+  }
+  .social {
+    display: inline-flex;
+    margin-top: 0.4rem;
+  }
+  .copyright {
+    grid-column: 1 / -1;
+    margin: 0.5rem 0 0;
+  }
+  @media (max-width: 48rem) {
+    .footer-inner {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
